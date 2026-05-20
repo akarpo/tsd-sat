@@ -1,0 +1,7 @@
+# Raw data downloads (large, intermediate files)
+co_raw/
+ct_raw/
+il_raw/
+ri_raw/
+delaware_raw.csv
+delaware_sat.csv

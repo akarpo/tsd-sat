@@ -1,0 +1,1558 @@
+school_year,district,school_name,erw_score,math_score,composite_score,n_tested
+2018-19,Darien School District,Darien High School,611.0,629.0,1240.0,345.0
+2018-19,New Canaan School District,New Canaan High School,619.0,620.0,1239.0,293.0
+2018-19,Westport School District,Staples High School,613.0,612.0,1225.0,433.0
+2018-19,Wilton School District,Wilton High School,615.0,596.0,1211.0,306.0
+2018-19,Ridgefield School District,Ridgefield High School,604.0,605.0,1209.0,
+2018-19,Weston School District,Weston High School,604.0,590.0,1194.0,182.0
+2018-19,Regional School District 09,Joel Barlow High School,589.0,587.0,1176.0,205.0
+2018-19,Avon School District,Avon High School,584.0,589.0,1173.0,230.0
+2018-19,Fairfield School District,Fairfield Ludlowe High School,579.0,589.0,1168.0,366.0
+2018-19,Regional School District 18,Lyme-Old Lyme High School,583.0,585.0,1168.0,
+2018-19,Simsbury School District,Simsbury High School,589.0,577.0,1166.0,355.0
+2018-19,Farmington School District,Farmington High School,582.0,580.0,1162.0,289.0
+2018-19,Madison School District,Daniel Hand High School,580.0,580.0,1160.0,280.0
+2018-19,Glastonbury School District,Glastonbury High School,571.0,584.0,1155.0,
+2018-19,Greenwich School District,Greenwich High School,581.0,574.0,1155.0,668.0
+2018-19,Guilford School District,Guilford High School,578.0,577.0,1155.0,283.0
+2018-19,Newtown School District,Newtown High School,573.0,579.0,1152.0,400.0
+2018-19,West Hartford School District,Hall High School,582.0,565.0,1147.0,347.0
+2018-19,Learn,Marine Science Magnet High School,589.0,557.0,1146.0,63.0
+2018-19,Monroe School District,Masuk High School,566.0,573.0,1139.0,
+2018-19,Regional School District 08,RHAM High School,566.0,572.0,1138.0,244.0
+2018-19,Regional School District 19,E. O. Smith High School,559.0,577.0,1136.0,279.0
+2018-19,Cheshire School District,Cheshire High School,571.0,563.0,1134.0,
+2018-19,Regional School District 15,Pomperaug Regional High School,564.0,570.0,1134.0,
+2018-19,Trumbull School District,Trumbull High School,563.0,571.0,1134.0,467.0
+2018-19,Regional School District 05,Amity Regional High School,569.0,563.0,1132.0,369.0
+2018-19,Tolland School District,Tolland High School,559.0,572.0,1131.0,
+2018-19,Regional School District 07,Northwestern Regional High School,557.0,568.0,1125.0,151.0
+2018-19,Canton School District,Canton High School,566.0,556.0,1122.0,
+2018-19,Granby School District,Granby Memorial High School,570.0,551.0,1121.0,160.0
+2018-19,North Stonington School District,Wheeler High School,572.0,549.0,1121.0,46.0
+2018-19,South Windsor School District,South Windsor High School,558.0,556.0,1114.0,
+2018-19,Fairfield School District,Fairfield Warde High School,557.0,555.0,1112.0,352.0
+2018-19,West Hartford School District,Conard High School,557.0,555.0,1112.0,338.0
+2018-19,Norwalk School District,Center for Global Studies,565.0,542.0,1107.0,60.0
+2018-19,Regional School District 04,Valley Regional High School,566.0,538.0,1104.0,137.0
+2018-19,Hartford School District,University High School of Science and Engineering,545.0,557.0,1102.0,106.0
+2018-19,Regional School District 17,Haddam-Killingworth High School,556.0,546.0,1102.0,158.0
+2018-19,Brookfield School District,Brookfield High School,549.0,550.0,1099.0,198.0
+2018-19,Regional School District 12,Shepaug Valley School,558.0,540.0,1098.0,74.0
+2018-19,Regional School District 13,Coginchaug Regional High School,562.0,535.0,1097.0,122.0
+2018-19,East Lyme School District,East Lyme High School,557.0,535.0,1092.0,
+2018-19,East Hartford School District,Connecticut IB Academy,565.0,526.0,1091.0,45.0
+2018-19,Coventry School District,Coventry High School,549.0,538.0,1087.0,
+2018-19,Regional School District 16,Woodland Regional High School,543.0,542.0,1085.0,
+2018-19,Stonington School District,Stonington High School,552.0,532.0,1084.0,
+2018-19,Regional School District 10,Lewis S. Mills High School,554.0,527.0,1081.0,150.0
+2018-19,Westbrook School District,Westbrook High School,551.0,530.0,1081.0,51.0
+2018-19,Suffield School District,Suffield High School,551.0,527.0,1078.0,181.0
+2018-19,Litchfield School District,Litchfield High School,552.0,523.0,1075.0,80.0
+2018-19,East Granby School District,East Granby High School,554.0,518.0,1072.0,53.0
+2018-19,Southington School District,Southington High School,535.0,534.0,1069.0,499.0
+2018-19,New Fairfield School District,New Fairfield High School,546.0,522.0,1068.0,189.0
+2018-19,Shelton School District,Shelton High School,535.0,529.0,1064.0,360.0
+2018-19,Capitol Region Education Council,Academy of Aerospace and Engineering,531.0,531.0,1062.0,100.0
+2018-19,Newington School District,Newington High School,535.0,527.0,1062.0,304.0
+2018-19,Somers School District,Somers High School,543.0,518.0,1061.0,102.0
+2018-19,New Milford School District,New Milford High School,530.0,530.0,1060.0,325.0
+2018-19,Old Saybrook School District,Old Saybrook Senior High School,532.0,528.0,1060.0,121.0
+2018-19,Regional School District 11,Parish Hill High School,536.0,523.0,1059.0,27.0
+2018-19,Berlin School District,Berlin High School,539.0,518.0,1057.0,199.0
+2018-19,Milford School District,Joseph A. Foran High School,536.0,520.0,1056.0,220.0
+2018-19,Bethel School District,Bethel High School,531.0,524.0,1055.0,
+2018-19,Rocky Hill School District,Rocky Hill High School,531.0,524.0,1055.0,
+2018-19,Stamford School District,"The Academy of Information, Technology & Engineering",538.0,517.0,1055.0,148.0
+2018-19,East Haddam School District,Nathan Hale-Ray High School,541.0,512.0,1053.0,78.0
+2018-19,Ellington School District,Ellington High School,534.0,519.0,1053.0,181.0
+2018-19,Wolcott School District,Wolcott High School,529.0,524.0,1053.0,
+2018-19,The Woodstock Academy District,The Woodstock Academy,520.0,528.0,1048.0,276.0
+2018-19,Bolton School District,Bolton High School,540.0,506.0,1046.0,61.0
+2018-19,Branford School District,Branford High School,526.0,517.0,1043.0,219.0
+2018-19,East Hampton School District,East Hampton High School,541.0,502.0,1043.0,114.0
+2018-19,Colchester School District,Bacon Academy,532.0,509.0,1041.0,
+2018-19,Portland School District,Portland High School,521.0,520.0,1041.0,88.0
+2018-19,Waterford School District,Waterford High School,525.0,515.0,1040.0,203.0
+2018-19,Wethersfield School District,Wethersfield High School,526.0,514.0,1040.0,268.0
+2018-19,Cromwell School District,Cromwell High School,525.0,511.0,1036.0,124.0
+2018-19,Wallingford School District,Mark T. Sheehan High School,525.0,511.0,1036.0,197.0
+2018-19,Milford School District,Jonathan Law High School,522.0,512.0,1034.0,179.0
+2018-19,Stafford School District,Stafford High School,523.0,510.0,1033.0,95.0
+2018-19,Learn,Three Rivers Middle College Magnet School,528.0,504.0,1032.0,32.0
+2018-19,Lebanon School District,Lyman Memorial High School,521.0,509.0,1030.0,77.0
+2018-19,Regional School District 06,Wamogo Regional High School,535.0,495.0,1030.0,108.0
+2018-19,Regional School District 14,Nonnewaug High School,526.0,504.0,1030.0,141.0
+2018-19,Clinton School District,The Morgan School,537.0,492.0,1029.0,161.0
+2018-19,Thomaston School District,Thomaston High School,530.0,498.0,1028.0,
+2018-19,New Haven School District,Engineering - Science University Magnet School,516.0,510.0,1026.0,84.0
+2018-19,Wallingford School District,Lyman Hall High School,523.0,500.0,1023.0,252.0
+2018-19,North Branford School District,North Branford High School,517.0,505.0,1022.0,132.0
+2018-19,Groton School District,Robert E. Fitch High School,518.0,503.0,1021.0,218.0
+2018-19,North Haven School District,North Haven High School,516.0,504.0,1020.0,247.0
+2018-19,Ledyard School District,Ledyard High School,518.0,499.0,1017.0,182.0
+2018-19,Oxford School District,Oxford High School,526.0,491.0,1017.0,
+2018-19,Regional School District 01,Housatonic Valley Regional High School,528.0,482.0,1010.0,90.0
+2018-19,Montville School District,Montville High School,526.0,483.0,1009.0,
+2018-19,Enfield School District,Enfield High School,509.0,499.0,1008.0,323.0
+2018-19,Plainville School District,Plainville High School,507.0,498.0,1005.0,155.0
+2018-19,Seymour School District,Seymour High School,511.0,493.0,1004.0,160.0
+2018-19,Bristol School District,Bristol Eastern High School,509.0,487.0,996.0,233.0
+2018-19,Plymouth School District,Terryville High School,501.0,494.0,995.0,92.0
+2018-19,New London School District,Science and Technology Magnet Pathway for High School Grades,499.0,491.0,990.0,81.0
+2018-19,Vernon School District,Rockville High School,503.0,486.0,989.0,185.0
+2018-19,Bristol School District,Bristol Central High School,499.0,486.0,985.0,263.0
+2018-19,Bridgeport School District,"Biotechnology, Research & Zoological Studies Magnet High School",500.0,481.0,981.0,106.0
+2018-19,Hamden School District,Hamden High School,501.0,478.0,979.0,356.0
+2018-19,Norwich Free Academy District,Norwich Free Academy,498.0,480.0,978.0,
+2018-19,Killingly School District,Killingly High School,502.0,475.0,977.0,153.0
+2018-19,Watertown School District,Watertown High School,495.0,482.0,977.0,200.0
+2018-19,Stamford School District,Stamford High School,492.0,484.0,976.0,400.0
+2018-19,Stamford School District,Westhill High School,491.0,485.0,976.0,456.0
+2018-19,Achievement First Bridgeport Academy District,Achievement First Bridgeport Academy,488.0,487.0,975.0,47.0
+2018-19,Thompson School District,Tourtellotte Memorial High School,504.0,470.0,974.0,41.0
+2018-19,Stratford School District,Bunnell High School,490.0,476.0,966.0,249.0
+2018-19,East Windsor School District,East Windsor High School,490.0,475.0,965.0,66.0
+2018-19,Middletown School District,Middletown High School,492.0,472.0,964.0,303.0
+2018-19,Norwalk School District,Norwalk High School,489.0,473.0,962.0,367.0
+2018-19,Achievement First Hartford Academy District,Achievement First Hartford Academy,469.0,492.0,961.0,39.0
+2018-19,Windsor School District,Windsor High School,491.0,469.0,960.0,273.0
+2018-19,Griswold School District,Griswold High School,493.0,466.0,959.0,
+2018-19,Waterbury School District,Waterbury Career Academy,491.0,468.0,959.0,180.0
+2018-19,Manchester School District,Manchester High School,484.0,473.0,957.0,330.0
+2018-19,Norwalk School District,Brien McMahon High School,482.0,474.0,956.0,322.0
+2018-19,Capitol Region Education Council,Academy of Science and Innovation,494.0,458.0,952.0,126.0
+2018-19,Elm City College Preparatory School District,Elm City College Preparatory School,478.0,474.0,952.0,50.0
+2018-19,Capitol Region Education Council,Academy of International Studies 6-12,500.0,450.0,950.0,76.0
+2018-19,New Haven School District,Sound School,496.0,454.0,950.0,81.0
+2018-19,Hartford School District,Hartford Magnet Trinity College Academy,479.0,470.0,949.0,117.0
+2018-19,Amistad Academy District,Amistad Academy,474.0,474.0,948.0,55.0
+2018-19,Hartford School District,Pathways Academy of Technology and Design,485.0,461.0,946.0,81.0
+2018-19,The Gilbert School District,The Gilbert School,478.0,466.0,944.0,89.0
+2018-19,Torrington School District,Torrington High School,483.0,461.0,944.0,178.0
+2018-19,Connecticut Technical Education and Career System,W. F. Kaynor Technical High School,482.0,461.0,943.0,180.0
+2018-19,Eastern Connecticut Regional Educational Service Center (EASTCONN),Arts at the Capitol Theater Magnet School (ACT),513.0,430.0,943.0,35.0
+2018-19,Learn,Connecticut River Academy at Goodwin University,487.0,456.0,943.0,108.0
+2018-19,Plainfield School District,Plainfield High School,488.0,453.0,941.0,158.0
+2018-19,Danbury School District,Danbury High School,484.0,456.0,940.0,691.0
+2018-19,Bridgeport School District,"Aerospace/Hydrospace, Engineering and Physical Sciences Magnet High School",474.0,465.0,939.0,89.0
+2018-19,Windsor Locks School District,Windsor Locks High School,483.0,456.0,939.0,99.0
+2018-19,Hartford School District,Classical Magnet School,481.0,456.0,937.0,61.0
+2018-19,Hartford School District,Sport and Medical Sciences Academy,471.0,466.0,937.0,103.0
+2018-19,Connecticut Technical Education and Career System,H. C. Wilcox Technical High School,478.0,455.0,933.0,181.0
+2018-19,Stratford School District,Stratford High School,481.0,451.0,932.0,234.0
+2018-19,Waterbury School District,Waterbury Arts Magnet School,485.0,443.0,928.0,109.0
+2018-19,Capitol Region Education Council,Greater Hartford Academy of the Arts High School - Full Day,486.0,441.0,927.0,104.0
+2018-19,Hartford School District,Great Path Academy at CT State Manchester,484.0,441.0,925.0,73.0
+2018-19,Bridgeport School District,Information Technology & Software Engineering Magnet High School,469.0,453.0,922.0,100.0
+2018-19,Naugatuck School District,Naugatuck High School,474.0,447.0,921.0,
+2018-19,Putnam School District,Putnam High School,484.0,436.0,920.0,60.0
+2018-19,Bloomfield School District,Global Experience Magnet School,494.0,425.0,919.0,23.0
+2018-19,Connecticut Technical Education and Career System,Norwich Technical High School,467.0,449.0,916.0,142.0
+2018-19,Bloomfield School District,Bloomfield High School,473.0,442.0,915.0,131.0
+2018-19,Ansonia School District,Ansonia High School,469.0,443.0,912.0,141.0
+2018-19,Capital Preparatory Harbor School District,Capital Preparatory Harbor School,470.0,440.0,910.0,44.0
+2018-19,Connecticut Technical Education and Career System,H. H. Ellis Technical High School,461.0,449.0,910.0,144.0
+2018-19,Connecticut Technical Education and Career System,Henry Abbott Technical High School,462.0,447.0,909.0,161.0
+2018-19,West Haven School District,West Haven High School,469.0,437.0,906.0,
+2018-19,East Hartford School District,East Hartford High School,458.0,445.0,903.0,395.0
+2018-19,East Haven School District,East Haven High School,465.0,436.0,901.0,218.0
+2018-19,Eastern Connecticut Regional Educational Service Center (EASTCONN),Quinebaug Middle College,472.0,429.0,901.0,48.0
+2018-19,Connecticut Technical Education and Career System,Oliver Wolcott Technical High School,458.0,442.0,900.0,153.0
+2018-19,Connecticut Technical Education and Career System,Emmett O'Brien Technical High School,467.0,430.0,897.0,142.0
+2018-19,New Haven School District,New Haven Academy,454.0,439.0,893.0,59.0
+2018-19,Derby School District,Derby High School,467.0,425.0,892.0,
+2018-19,Connecticut Technical Education and Career System,Howell Cheney Technical High School,455.0,434.0,889.0,129.0
+2018-19,Connecticut Technical Education and Career System,J. M. Wright Technical High School,459.0,430.0,889.0,87.0
+2018-19,Connecticut Technical Education and Career System,Ella T. Grasso Technical High School,444.0,443.0,887.0,120.0
+2018-19,Connecticut Technical Education and Career System,Platt Technical High School,455.0,432.0,887.0,175.0
+2018-19,Hartford School District,Kinsella Magnet School of Performing Arts: PK-8 Campus,467.0,420.0,887.0,45.0
+2018-19,Meriden School District,Francis T. Maloney High School,458.0,428.0,886.0,274.0
+2018-19,Connecticut Technical Education and Career System,Vinal Technical High School,455.0,429.0,884.0,103.0
+2018-19,Meriden School District,Orville H. Platt High School,456.0,427.0,883.0,215.0
+2018-19,New Haven School District,Cooperative High School - Inter-District Magnet,454.0,429.0,883.0,156.0
+2018-19,Explorations District,Explorations,466.0,414.0,880.0,22.0
+2018-19,New Haven School District,Hill Regional Career High School,451.0,425.0,876.0,151.0
+2018-19,Bridgeport School District,Central High School,447.0,425.0,872.0,354.0
+2018-19,Hartford School District,Capital Preparatory Magnet School,449.0,420.0,869.0,36.0
+2018-19,Connecticut Technical Education and Career System,Windham Technical High School,444.0,424.0,868.0,105.0
+2018-19,The Bridge Academy District,The Bridge Academy,443.0,425.0,868.0,35.0
+2018-19,Connecticut Technical Education and Career System,Bullard-Havens Technical High School,442.0,420.0,862.0,173.0
+2018-19,Windham School District,Windham High School,441.0,420.0,861.0,113.0
+2018-19,New Haven School District,Metropolitan Business Academy,442.0,416.0,858.0,99.0
+2018-19,Common Ground High School District,Common Ground High School,441.0,412.0,853.0,41.0
+2018-19,New Britain School District,New Britain High School,432.0,417.0,849.0,434.0
+2018-19,Connecticut Technical Education and Career System,E. C. Goodwin Technical High School,426.0,411.0,837.0,145.0
+2018-19,New Haven School District,Wilbur Cross High School,427.0,407.0,834.0,293.0
+2018-19,Waterbury School District,John F. Kennedy High School,427.0,401.0,828.0,281.0
+2018-19,New Haven School District,High School In The Community,429.0,397.0,826.0,55.0
+2018-19,Capitol Region Education Council,Academy of Computer Science and Engineering,429.0,396.0,825.0,69.0
+2018-19,Connecticut Technical Education and Career System,A. I. Prince Technical High School,422.0,403.0,825.0,147.0
+2018-19,Hartford School District,Journalism and Media Academy,425.0,396.0,821.0,29.0
+2018-19,Connecticut Technical Education and Career System,Eli Whitney Technical High School,418.0,398.0,816.0,130.0
+2018-19,Danbury School District,Alternative Center For Excellence,415.0,390.0,805.0,22.0
+2018-19,New London School District,New London High School,406.0,394.0,800.0,129.0
+2018-19,Hartford School District,HPHS Law and Government Academy,416.0,383.0,799.0,43.0
+2018-19,Hartford School District,Global Communications Academy,411.0,384.0,795.0,32.0
+2018-19,Waterbury School District,Crosby High School,412.0,383.0,795.0,246.0
+2018-19,New Haven School District,James Hillhouse High School,400.0,391.0,791.0,152.0
+2018-19,Hartford School District,HPHS Engineering and Green Technology Academy,401.0,385.0,786.0,51.0
+2018-19,Waterbury School District,Wilby High School,404.0,376.0,780.0,221.0
+2018-19,Bridgeport School District,Bridgeport Military Academy,404.0,371.0,775.0,65.0
+2018-19,Stamford Academy District,Stamford Academy,391.0,374.0,765.0,29.0
+2018-19,Bridgeport School District,Bassick High School,399.0,365.0,764.0,128.0
+2018-19,New Britain School District,New Britain High School Satellite Careers Academy,390.0,369.0,759.0,45.0
+2018-19,Hartford School District,Bulkeley High School,387.0,367.0,754.0,99.0
+2018-19,Hartford School District,HPHS Nursing and Health Sciences Academy,382.0,372.0,754.0,45.0
+2018-19,Bridgeport School District,Warren Harding High School,387.0,363.0,750.0,207.0
+2018-19,Hartford School District,"High School, Inc.",378.0,361.0,739.0,35.0
+2018-19,East Hartford School District,Synergy Alternative Program,367.0,352.0,719.0,34.0
+2018-19,Ansonia School District,P.A.C.E. (Positive And Creative Education),,,,
+2018-19,Ansonia School District,P.A.C.E. - PM (Positive And Creative Education - PM),,,,
+2018-19,Area Cooperative Educational Services,Whitney High School North,,,,18.0
+2018-19,Bethel School District,TASK,,,,
+2018-19,Bloomfield School District,Learning Academy at Bloomfield,,,,0.0
+2018-19,Branford School District,Branford High School Atlas Program,,,,9.0
+2018-19,Bristol School District,ACCESS,,,,0.0
+2018-19,Bristol School District,Bristol Preparatory Academy,,,,6.0
+2018-19,Canton School District,Canton Academy,,,,
+2018-19,Capitol Region Education Council,Farmington Valley Regional Diagnostic Center,,,,
+2018-19,Capitol Region Education Council,John J. Allison Polaris Center,,,,8.0
+2018-19,Capitol Region Education Council,Lincoln Academy Regional Interdistrict Collaborative,,,,
+2018-19,Cheshire School District,Humiston Alternative School,,,,
+2018-19,Colchester School District,School Resilience Program,,,,
+2018-19,Cooperative Educational Services,Merit Academy,,,,12.0
+2018-19,Coventry School District,Coventry Academy,,,,
+2018-19,Derby School District,RAISE Academy,,,,
+2018-19,East Hartford School District,Woodland School,,,,14.0
+2018-19,East Lyme School District,Coastal Connections,,,,
+2018-19,Eastern Connecticut Regional Educational Service Center (EASTCONN),EastConn Special Education,,,,7.0
+2018-19,EdAdvance,B.E.A.M Elementary School,,,,
+2018-19,EdAdvance,Steps Middle and High School,,,,
+2018-19,EdAdvance,Steps-Expelled Student,,,,
+2018-19,EdAdvance,Torrington Alternative Program,,,,
+2018-19,Fairfield School District,Walter Fitzgerald Campus,,,,9.0
+2018-19,Farmington School District,Farmington Alternative High School,,,,6.0
+2018-19,Glastonbury School District,Links Academy,,,,
+2018-19,Greenwich School District,Windrose,,,,13.0
+2018-19,Griswold School District,Griswold Soule Street Academy,,,,
+2018-19,Groton School District,Central Office Academy,,,,
+2018-19,Groton School District,New Beginnings Alternative Program,,,,
+2018-19,Hamden School District,Hamden Collaborative Learning Center,,,,13.0
+2018-19,Hartford School District,RISE - Bulkeley High School,,,,
+2018-19,Hartford School District,RISE - Hartford Public High School,,,,
+2018-19,Highville Charter School District,Highville Charter School,,,,14.0
+2018-19,Jumoke Academy District,Jumoke Academy,,,,
+2018-19,Manchester School District,Manchester High School-Site 2,,,,
+2018-19,Manchester School District,Manchester Regional Academy,,,,
+2018-19,Manchester School District,New Horizons,,,,
+2018-19,Meriden School District,SOAR - High,,,,0.0
+2018-19,Meriden School District,Success Academy,,,,6.0
+2018-19,Meriden School District,TLC - MHS,,,,
+2018-19,Meriden School District,TLC - PHS,,,,
+2018-19,Meriden School District,TSC - MHS,,,,
+2018-19,Meriden School District,TSC - PHS,,,,
+2018-19,Meriden School District,Venture Academy,,,,7.0
+2018-19,Middletown School District,Evening Program - MHS,,,,
+2018-19,Middletown School District,MHS - Alternative Education Program 1,,,,
+2018-19,Middletown School District,MHS- Alternative Education Program 3,,,,
+2018-19,Milford School District,The Academy,,,,10.0
+2018-19,Monroe School District,Masuk Alternative Program,,,,
+2018-19,Montville School District,The Palmer School,,,,
+2018-19,Naugatuck School District,Genesis Academy,,,,
+2018-19,New Britain School District,Brookside School,,,,
+2018-19,New Britain School District,The Catalyst Academy,,,,
+2018-19,New Haven School District,Gateway to College Program,,,,
+2018-19,New Haven School District,James Hillhouse Self Contained MD,,,,0.0
+2018-19,New Haven School District,Riverside Education Academy,,,,
+2018-19,Norwich Free Academy District,Alternative Pathways to Success,,,,0.0
+2018-19,Norwich Free Academy District,Night School,,,,
+2018-19,Norwich School District,Virtual Learning Academy,,,,
+2018-19,Oxford School District,Connections Alternative Learning Center,,,,
+2018-19,Regional School District 04,John Winthrop Middle School,,,,0.0
+2018-19,Regional School District 07,AIM,,,,
+2018-19,Regional School District 07,Links,,,,
+2018-19,Regional School District 07,STEP,,,,
+2018-19,Regional School District 15,MIJ Program,,,,
+2018-19,Regional School District 16,WRHS Alternative Education Program,,,,
+2018-19,Regional School District 18,Alternative Program,,,,
+2018-19,Regional School District 19,E.O. Smith High School at the Depot Campus,,,,
+2018-19,Regional School District 19,PM Panthers,,,,
+2018-19,Ridgefield School District,Alternative High School,,,,
+2018-19,Rocky Hill School District,Pathways,,,,
+2018-19,South Windsor School District,Alternative Education Program,,,,
+2018-19,Southington School District,Karen Smith Academy,,,,10.0
+2018-19,Southington School District,Therapeutic Learning Center (TLC) - SHS,,,,0.0
+2018-19,Stamford School District,Anchor,,,,9.0
+2018-19,Stonington School District,SAILS,,,,
+2018-19,Stratford School District,ALPHA,,,,
+2018-19,Stratford School District,STEPS 9-12,,,,
+2018-19,Thomaston School District,PATHS,,,,
+2018-19,Tolland School District,TALC,,,,
+2018-19,Trumbull School District,REACH,,,,
+2018-19,Trumbull School District,Trumbull Alternative School,,,,
+2018-19,Unified School District #2,Albert J. Solnit - South Campus,,,,
+2018-19,Unified School District #2,Albert J. Solnit Children's Center - North Campus,,,,
+2018-19,Wallingford School District,A.R.T.S. Academy,,,,
+2018-19,Wallingford School District,Education Enhancement Program,,,,
+2018-19,Waterbury School District,Enlightenment School,,,,6.0
+2018-19,Waterbury School District,State Street School,,,,6.0
+2018-19,West Hartford School District,REACH,,,,
+2018-19,West Hartford School District,Strive-West Hartford,,,,
+2018-19,West Haven School District,Blended,,,,
+2018-19,West Haven School District,Blended (Molloy),,,,0.0
+2018-19,West Haven School District,PACE,,,,0.0
+2018-19,Windham School District,Windham STEPS Academy,,,,0.0
+2018-19,Windsor Locks School District,Pine Meadow Academy,,,,8.0
+2018-19,Windsor School District,Expulsion,,,,
+2018-19,Windsor School District,Spark,,,,
+2018-19,Wolcott School District,Phoenix Program,,,,
+2021-22,Westport School District,Staples High School,604.0,618.0,1222.0,434.0
+2021-22,Darien School District,Darien High School,601.0,620.0,1221.0,323.0
+2021-22,Weston School District,Weston High School,607.0,587.0,1194.0,181.0
+2021-22,Wilton School District,Wilton High School,594.0,581.0,1175.0,313.0
+2021-22,Ridgefield School District,Ridgefield High School,593.0,581.0,1174.0,361.0
+2021-22,New Canaan School District,New Canaan High School,587.0,581.0,1168.0,314.0
+2021-22,Regional School District 18,Lyme-Old Lyme High School,583.0,577.0,1160.0,110.0
+2021-22,Regional School District 05,Amity Regional High School,576.0,576.0,1152.0,307.0
+2021-22,Avon School District,Avon High School,576.0,574.0,1150.0,227.0
+2021-22,Simsbury School District,Simsbury High School,577.0,563.0,1140.0,280.0
+2021-22,Farmington School District,Farmington High School,577.0,562.0,1139.0,
+2021-22,Greenwich School District,Greenwich High School,573.0,566.0,1139.0,638.0
+2021-22,Fairfield School District,Fairfield Ludlowe High School,570.0,568.0,1138.0,335.0
+2021-22,Learn,Marine Science Magnet High School,581.0,555.0,1136.0,59.0
+2021-22,Regional School District 09,Joel Barlow High School,571.0,563.0,1134.0,194.0
+2021-22,Glastonbury School District,Glastonbury High School,565.0,566.0,1131.0,
+2021-22,West Hartford School District,Hall High School,568.0,563.0,1131.0,354.0
+2021-22,East Lyme School District,East Lyme High School,572.0,557.0,1129.0,233.0
+2021-22,Guilford School District,Guilford High School,566.0,563.0,1129.0,281.0
+2021-22,Madison School District,Daniel Hand High School,553.0,564.0,1117.0,214.0
+2021-22,Norwalk School District,Center for Global Studies,579.0,533.0,1112.0,72.0
+2021-22,Trumbull School District,Trumbull High School,548.0,559.0,1107.0,475.0
+2021-22,Regional School District 15,Pomperaug Regional High School,550.0,552.0,1102.0,
+2021-22,Tolland School District,Tolland High School,546.0,556.0,1102.0,180.0
+2021-22,Fairfield School District,Fairfield Warde High School,557.0,544.0,1101.0,349.0
+2021-22,North Stonington School District,Wheeler High School,566.0,535.0,1101.0,56.0
+2021-22,Cheshire School District,Cheshire High School,555.0,543.0,1098.0,
+2021-22,Regional School District 08,RHAM High School,549.0,549.0,1098.0,200.0
+2021-22,Regional School District 04,Valley Regional High School,565.0,531.0,1096.0,120.0
+2021-22,South Windsor School District,South Windsor High School,544.0,552.0,1096.0,
+2021-22,Regional School District 19,E. O. Smith High School,552.0,543.0,1095.0,
+2021-22,East Hartford School District,Connecticut IB Academy,554.0,539.0,1093.0,36.0
+2021-22,Rocky Hill School District,Rocky Hill High School,549.0,539.0,1088.0,166.0
+2021-22,Monroe School District,Masuk High School,548.0,536.0,1084.0,
+2021-22,Newtown School District,Newtown High School,538.0,544.0,1082.0,343.0
+2021-22,Granby School District,Granby Memorial High School,549.0,532.0,1081.0,122.0
+2021-22,Canton School District,Canton High School,548.0,531.0,1079.0,120.0
+2021-22,West Hartford School District,Conard High School,538.0,534.0,1072.0,319.0
+2021-22,Brookfield School District,Brookfield High School,539.0,530.0,1069.0,209.0
+2021-22,Bolton School District,Bolton High School,551.0,517.0,1068.0,71.0
+2021-22,Old Saybrook School District,Old Saybrook Senior High School,538.0,530.0,1068.0,90.0
+2021-22,Regional School District 13,Coginchaug Regional High School,542.0,526.0,1068.0,105.0
+2021-22,Ellington School District,Ellington High School,535.0,530.0,1065.0,
+2021-22,New Haven School District,Engineering - Science University Magnet School,543.0,522.0,1065.0,71.0
+2021-22,Regional School District 17,Haddam-Killingworth High School,545.0,516.0,1061.0,153.0
+2021-22,East Granby School District,East Granby High School,545.0,514.0,1059.0,72.0
+2021-22,Stonington School District,Stonington High School,538.0,518.0,1056.0,138.0
+2021-22,Regional School District 06,Wamogo Regional High School,549.0,503.0,1052.0,97.0
+2021-22,Milford School District,Joseph A. Foran High School,530.0,521.0,1051.0,202.0
+2021-22,Litchfield School District,Litchfield High School,529.0,521.0,1050.0,56.0
+2021-22,East Haddam School District,Nathan Hale-Ray High School,533.0,516.0,1049.0,59.0
+2021-22,Regional School District 10,Lewis S. Mills High School,536.0,509.0,1045.0,154.0
+2021-22,Somers School District,Somers High School,521.0,523.0,1044.0,105.0
+2021-22,Southington School District,Southington High School,523.0,519.0,1042.0,502.0
+2021-22,Berlin School District,Berlin High School,522.0,517.0,1039.0,231.0
+2021-22,New Milford School District,New Milford High School,529.0,509.0,1038.0,306.0
+2021-22,Learn,Three Rivers Middle College Magnet School,544.0,493.0,1037.0,
+2021-22,Suffield School District,Suffield High School,530.0,507.0,1037.0,164.0
+2021-22,Clinton School District,The Morgan School,519.0,513.0,1032.0,155.0
+2021-22,Colchester School District,Bacon Academy,516.0,516.0,1032.0,168.0
+2021-22,Waterford School District,Waterford High School,531.0,501.0,1032.0,173.0
+2021-22,Regional School District 12,Shepaug Valley School,528.0,503.0,1031.0,64.0
+2021-22,Regional School District 07,Northwestern Regional High School,526.0,504.0,1030.0,141.0
+2021-22,Bethel School District,Bethel High School,520.0,509.0,1029.0,
+2021-22,Ledyard School District,Ledyard High School,518.0,510.0,1028.0,190.0
+2021-22,Westbrook School District,Westbrook High School,521.0,507.0,1028.0,63.0
+2021-22,North Haven School District,North Haven High School,516.0,509.0,1025.0,197.0
+2021-22,Wallingford School District,Mark T. Sheehan High School,517.0,508.0,1025.0,
+2021-22,New Fairfield School District,New Fairfield High School,516.0,508.0,1024.0,
+2021-22,Norwalk School District,P-TECH Norwalk,518.0,503.0,1021.0,91.0
+2021-22,Coventry School District,Coventry High School,516.0,504.0,1020.0,
+2021-22,Cromwell School District,Cromwell High School,509.0,508.0,1017.0,140.0
+2021-22,North Branford School District,North Branford High School,518.0,499.0,1017.0,114.0
+2021-22,Regional School District 16,Woodland Regional High School,514.0,503.0,1017.0,152.0
+2021-22,Regional School District 11,Parish Hill High School,501.0,515.0,1016.0,29.0
+2021-22,Portland School District,Portland High School,514.0,501.0,1015.0,76.0
+2021-22,Oxford School District,Oxford High School,521.0,493.0,1014.0,
+2021-22,Stafford School District,Stafford High School,512.0,502.0,1014.0,84.0
+2021-22,The Woodstock Academy District,The Woodstock Academy,516.0,497.0,1013.0,309.0
+2021-22,Shelton School District,Shelton High School,509.0,498.0,1007.0,318.0
+2021-22,Wolcott School District,Wolcott High School,513.0,493.0,1006.0,
+2021-22,Stamford School District,"The Academy of Information, Technology & Engineering",522.0,483.0,1005.0,142.0
+2021-22,Newington School District,Newington High School,499.0,504.0,1003.0,311.0
+2021-22,Thomaston School District,Thomaston High School,512.0,491.0,1003.0,
+2021-22,Wallingford School District,Lyman Hall High School,514.0,489.0,1003.0,217.0
+2021-22,Montville School District,Montville High School,512.0,490.0,1002.0,
+2021-22,Regional School District 14,Nonnewaug High School,510.0,492.0,1002.0,163.0
+2021-22,Wethersfield School District,Wethersfield High School,503.0,490.0,993.0,283.0
+2021-22,Lebanon School District,Lyman Memorial High School,509.0,479.0,988.0,70.0
+2021-22,Milford School District,Jonathan Law High School,499.0,488.0,987.0,
+2021-22,Seymour School District,Seymour High School,503.0,483.0,986.0,144.0
+2021-22,East Hampton School District,East Hampton High School,502.0,479.0,981.0,123.0
+2021-22,Hartford School District,University High School of Science and Engineering,499.0,482.0,981.0,99.0
+2021-22,Groton School District,Robert E. Fitch High School,498.0,480.0,978.0,189.0
+2021-22,Stamford School District,Westhill High School,497.0,481.0,978.0,382.0
+2021-22,Branford School District,Branford High School,499.0,476.0,975.0,194.0
+2021-22,Bridgeport School District,"Aerospace/Hydrospace, Engineering and Physical Sciences Magnet High School",494.0,479.0,973.0,
+2021-22,Thompson School District,Tourtellotte Memorial High School,491.0,482.0,973.0,37.0
+2021-22,Killingly School District,Killingly High School,505.0,467.0,972.0,160.0
+2021-22,Plainville School District,Plainville High School,491.0,480.0,971.0,151.0
+2021-22,Plymouth School District,Terryville High School,490.0,480.0,970.0,81.0
+2021-22,Watertown School District,Watertown High School,493.0,467.0,960.0,179.0
+2021-22,Enfield School District,Enfield High School,486.0,473.0,959.0,
+2021-22,Regional School District 01,Housatonic Valley Regional High School,496.0,463.0,959.0,82.0
+2021-22,Bristol School District,Bristol Eastern High School,490.0,467.0,957.0,265.0
+2021-22,Griswold School District,Griswold High School,490.0,467.0,957.0,
+2021-22,New London School District,Science and Technology Magnet Pathway for High School Grades,497.0,460.0,957.0,50.0
+2021-22,Hamden School District,Hamden High School,490.0,466.0,956.0,360.0
+2021-22,The Gilbert School District,The Gilbert School,496.0,458.0,954.0,65.0
+2021-22,Capitol Region Education Council,Academy of Aerospace and Engineering,479.0,473.0,952.0,97.0
+2021-22,Windsor School District,Windsor High School,481.0,469.0,950.0,254.0
+2021-22,Bristol School District,Bristol Central High School,481.0,465.0,946.0,290.0
+2021-22,Bridgeport School District,"Biotechnology, Research & Zoological Studies Magnet High School",482.0,457.0,939.0,89.0
+2021-22,Norwalk School District,Brien McMahon High School,475.0,462.0,937.0,367.0
+2021-22,Stamford School District,Stamford High School,476.0,461.0,937.0,332.0
+2021-22,Torrington School District,Torrington High School,478.0,455.0,933.0,177.0
+2021-22,Vernon School District,Rockville High School,475.0,458.0,933.0,203.0
+2021-22,Hartford School District,Great Path Academy at CT State Manchester,487.0,444.0,931.0,63.0
+2021-22,Norwich Free Academy District,Norwich Free Academy,479.0,452.0,931.0,
+2021-22,Eastern Connecticut Regional Educational Service Center (EASTCONN),Quinebaug Middle College,492.0,432.0,924.0,35.0
+2021-22,Windsor Locks School District,Windsor Locks High School,471.0,453.0,924.0,
+2021-22,Waterbury School District,Waterbury Career Academy,476.0,442.0,918.0,187.0
+2021-22,Manchester School District,Manchester High School,462.0,452.0,914.0,318.0
+2021-22,Connecticut Technical Education and Career System,Emmett O'Brien Technical High School,467.0,446.0,913.0,142.0
+2021-22,Connecticut Technical Education and Career System,Henry Abbott Technical High School,462.0,451.0,913.0,162.0
+2021-22,Naugatuck School District,Naugatuck High School,471.0,441.0,912.0,257.0
+2021-22,Stratford School District,Bunnell High School,466.0,446.0,912.0,
+2021-22,Eastern Connecticut Regional Educational Service Center (EASTCONN),Arts at the Capitol Theater Magnet School (ACT),496.0,412.0,908.0,43.0
+2021-22,Hartford School District,Pathways Academy of Technology and Design,465.0,443.0,908.0,71.0
+2021-22,Meriden School District,Francis T. Maloney High School,472.0,434.0,906.0,284.0
+2021-22,Middletown School District,Middletown High School,464.0,442.0,906.0,
+2021-22,Connecticut Technical Education and Career System,W. F. Kaynor Technical High School,462.0,443.0,905.0,180.0
+2021-22,Plainfield School District,Plainfield High School,463.0,442.0,905.0,124.0
+2021-22,Derby School District,Derby High School,470.0,434.0,904.0,
+2021-22,Stratford School District,Stratford High School,470.0,434.0,904.0,252.0
+2021-22,Putnam School District,Putnam High School,469.0,434.0,903.0,58.0
+2021-22,East Windsor School District,East Windsor High School,464.0,437.0,901.0,60.0
+2021-22,Bloomfield School District,Global Experience Magnet School,474.0,425.0,899.0,24.0
+2021-22,Bridgeport School District,Information Technology & Software Engineering Magnet High School,457.0,438.0,895.0,67.0
+2021-22,Connecticut Technical Education and Career System,Norwich Technical High School,458.0,437.0,895.0,161.0
+2021-22,East Haven School District,East Haven High School,461.0,434.0,895.0,182.0
+2021-22,Bloomfield School District,Bloomfield High School,454.0,440.0,894.0,112.0
+2021-22,Danbury School District,Danbury High School,458.0,436.0,894.0,719.0
+2021-22,Explorations District,Explorations,478.0,416.0,894.0,21.0
+2021-22,Goodwin University Educational Services (GUES),Connecticut River Academy at Goodwin University,457.0,434.0,891.0,113.0
+2021-22,Norwalk School District,Norwalk High School,443.0,445.0,888.0,313.0
+2021-22,Waterbury School District,Waterbury Arts Magnet School,464.0,423.0,887.0,109.0
+2021-22,Hartford School District,Sport and Medical Sciences Academy,443.0,440.0,883.0,65.0
+2021-22,Connecticut Technical Education and Career System,Ella T. Grasso Technical High School,450.0,432.0,882.0,133.0
+2021-22,Achievement First Bridgeport Academy District,Achievement First Bridgeport Academy,444.0,436.0,880.0,66.0
+2021-22,West Haven School District,West Haven High School,449.0,431.0,880.0,366.0
+2021-22,East Hartford School District,East Hartford High School,444.0,433.0,877.0,332.0
+2021-22,Hartford School District,Hartford Magnet Trinity College Academy,445.0,430.0,875.0,104.0
+2021-22,Connecticut Technical Education and Career System,Oliver Wolcott Technical High School,447.0,425.0,872.0,125.0
+2021-22,Amistad Academy District,Amistad Academy,436.0,434.0,870.0,65.0
+2021-22,Bridgeport School District,Central High School,449.0,421.0,870.0,359.0
+2021-22,Ansonia School District,Ansonia High School,451.0,418.0,869.0,105.0
+2021-22,Connecticut Technical Education and Career System,Windham Technical High School,449.0,420.0,869.0,110.0
+2021-22,Connecticut Technical Education and Career System,H. C. Wilcox Technical High School,444.0,423.0,867.0,190.0
+2021-22,New London School District,New London Visual and Performing Arts Magnet Pathway,446.0,420.0,866.0,27.0
+2021-22,Connecticut Technical Education and Career System,Platt Technical High School,443.0,422.0,865.0,193.0
+2021-22,New Haven School District,Cooperative High School - Inter-District Magnet,448.0,416.0,864.0,110.0
+2021-22,Connecticut Technical Education and Career System,H. H. Ellis Technical High School,444.0,418.0,862.0,166.0
+2021-22,Hartford School District,Classical Magnet School,448.0,413.0,861.0,48.0
+2021-22,Connecticut Technical Education and Career System,Vinal Technical High School,442.0,414.0,856.0,94.0
+2021-22,New Britain School District,New Britain High School,442.0,413.0,855.0,403.0
+2021-22,Capitol Region Education Council,Academy of International Studies 6-12,443.0,411.0,854.0,80.0
+2021-22,New Haven School District,New Haven Academy,433.0,420.0,853.0,67.0
+2021-22,Meriden School District,Orville H. Platt High School,437.0,415.0,852.0,234.0
+2021-22,New Haven School District,Sound School,441.0,411.0,852.0,90.0
+2021-22,Achievement First Hartford Academy District,Achievement First Hartford Academy,428.0,423.0,851.0,68.0
+2021-22,Capitol Region Education Council,Academy of Science and Innovation,441.0,410.0,851.0,94.0
+2021-22,Elm City College Preparatory School District,Elm City College Preparatory School,427.0,424.0,851.0,42.0
+2021-22,Capital Preparatory Harbor School District,Capital Preparatory Harbor School,426.0,420.0,846.0,52.0
+2021-22,Capitol Region Education Council,Greater Hartford Academy of the Arts High School - Full Day,447.0,397.0,844.0,74.0
+2021-22,New Haven School District,Metropolitan Business Academy,428.0,416.0,844.0,78.0
+2021-22,Connecticut Technical Education and Career System,Howell Cheney Technical High School,428.0,415.0,843.0,152.0
+2021-22,New Haven School District,Wilbur Cross High School,432.0,409.0,841.0,266.0
+2021-22,New Haven School District,High School In The Community,434.0,405.0,839.0,51.0
+2021-22,New Haven School District,Hill Regional Career High School,434.0,403.0,837.0,122.0
+2021-22,Connecticut Technical Education and Career System,E. C. Goodwin Technical High School,430.0,404.0,834.0,153.0
+2021-22,Common Ground High School District,Common Ground High School,431.0,400.0,831.0,51.0
+2021-22,The Bridge Academy District,The Bridge Academy,416.0,408.0,824.0,41.0
+2021-22,Windham School District,Windham High School,425.0,399.0,824.0,
+2021-22,Hartford School District,Kinsella Magnet School of Performing Arts: PK-8 Campus,431.0,391.0,822.0,
+2021-22,Waterbury School District,John F. Kennedy High School,425.0,394.0,819.0,202.0
+2021-22,Capitol Region Education Council,Academy of Computer Science and Engineering,418.0,396.0,814.0,69.0
+2021-22,Connecticut Technical Education and Career System,Bullard-Havens Technical High School,414.0,400.0,814.0,202.0
+2021-22,Connecticut Technical Education and Career System,J. M. Wright Technical High School,416.0,398.0,814.0,102.0
+2021-22,Connecticut Technical Education and Career System,Eli Whitney Technical High School,415.0,398.0,813.0,140.0
+2021-22,New Haven School District,James Hillhouse High School,410.0,395.0,805.0,161.0
+2021-22,Hartford School District,Capital Preparatory Magnet School,411.0,389.0,800.0,46.0
+2021-22,Connecticut Technical Education and Career System,A. I. Prince Technical High School,412.0,383.0,795.0,170.0
+2021-22,Great Oaks Charter School District,Great Oaks Charter School,408.0,387.0,795.0,67.0
+2021-22,Bridgeport School District,Bridgeport Military Academy,405.0,381.0,786.0,79.0
+2021-22,Bridgeport School District,Warren Harding High School,407.0,372.0,779.0,181.0
+2021-22,Hartford School District,Weaver High School,400.0,379.0,779.0,61.0
+2021-22,Waterbury School District,Crosby High School,401.0,377.0,778.0,272.0
+2021-22,Hartford School District,Hartford Public High School,385.0,386.0,771.0,89.0
+2021-22,Waterbury School District,Wilby High School,393.0,375.0,768.0,216.0
+2021-22,New London School District,New London High School,383.0,378.0,761.0,70.0
+2021-22,Bridgeport School District,Bassick High School,389.0,368.0,757.0,137.0
+2021-22,New Britain School District,New Britain High School Satellite Careers Academy,391.0,356.0,747.0,35.0
+2021-22,Hartford School District,Bulkeley High School,376.0,369.0,745.0,83.0
+2021-22,East Hartford School District,Synergy Alternative Program,379.0,355.0,734.0,28.0
+2021-22,Ansonia School District,P.A.C.E. (Positive And Creative Education),,,,
+2021-22,Ansonia School District,P.A.C.E. - PM (Positive And Creative Education - PM),,,,
+2021-22,Area Cooperative Educational Services,Whitney Academy,,,,
+2021-22,Area Cooperative Educational Services,Whitney High School North,,,,
+2021-22,Bethel School District,TASK,,,,
+2021-22,Branford School District,Branford High School Atlas Program,,,,8.0
+2021-22,Bridgeport School District,Bridgeport Learning Center,,,,
+2021-22,Bristol School District,ACCESS,,,,
+2021-22,Bristol School District,Bristol Preparatory Academy,,,,
+2021-22,Capitol Region Education Council,CREC Impact Academy,,,,6.0
+2021-22,Capitol Region Education Council,Farmington Valley Regional Diagnostic Center,,,,
+2021-22,Capitol Region Education Council,John J. Allison Polaris Center,,,,
+2021-22,Cheshire School District,Humiston Alternative School,,,,
+2021-22,Cooperative Educational Services,Merit Academy,,,,
+2021-22,Cooperative Educational Services,Oakview Middle/High School,,,,
+2021-22,Coventry School District,Coventry Academy,,,,
+2021-22,Danbury School District,Alternative Center For Excellence,,,,16.0
+2021-22,Derby School District,RAISE Academy,,,,
+2021-22,East Hartford School District,Woodland School,,,,7.0
+2021-22,East Lyme School District,Coastal Connections,,,,6.0
+2021-22,Eastern Connecticut Regional Educational Service Center (EASTCONN),EastConn Special Education,,,,9.0
+2021-22,EdAdvance,ACCESS Middle and High School,,,,0.0
+2021-22,EdAdvance,Steps Middle and High School,,,,
+2021-22,EdAdvance,Steps-Expelled Student,,,,0.0
+2021-22,Ellington School District,"BASES - Behavioral, Academic, Social and Emotional Support Program",,,,
+2021-22,Enfield School District,Eagle Academy - High,,,,0.0
+2021-22,Enfield School District,Enfield Alternative Education Program,,,,
+2021-22,Fairfield School District,Walter Fitzgerald Campus,,,,9.0
+2021-22,Farmington School District,Farmington Alternative High School,,,,
+2021-22,Glastonbury School District,Links Academy,,,,
+2021-22,Greenwich School District,Windrose,,,,16.0
+2021-22,Griswold School District,Griswold Soule Street Academy,,,,
+2021-22,Groton School District,Central Office Academy,,,,
+2021-22,Groton School District,New Beginnings Alternative Program,,,,
+2021-22,Hamden School District,Hamden Collaborative Learning Center,,,,9.0
+2021-22,Hartford School District,New Visions,,,,0.0
+2021-22,Hartford School District,RISE - Bulkeley High School,,,,0.0
+2021-22,Hartford School District,RISE - Hartford Public High School,,,,0.0
+2021-22,Hartford School District,Student Engagement Academy,,,,
+2021-22,Hartford School District,iGOAL 1 - HPHS,,,,0.0
+2021-22,Highville Charter School District,Highville Charter School,,,,10.0
+2021-22,Jumoke Academy District,Jumoke Academy,,,,7.0
+2021-22,Learn,LEARN SAILS Program,,,,
+2021-22,Manchester School District,Manchester High School-Site 2,,,,
+2021-22,Manchester School District,Manchester Regional Academy,,,,
+2021-22,Manchester School District,New Horizons,,,,0.0
+2021-22,Meriden School District,Success Academy,,,,
+2021-22,Meriden School District,TLC - MHS,,,,
+2021-22,Meriden School District,TLC - PHS,,,,
+2021-22,Meriden School District,TSC - MHS,,,,
+2021-22,Meriden School District,TSC - PHS,,,,
+2021-22,Meriden School District,Venture Academy,,,,
+2021-22,Middletown School District,Evening Program - MHS,,,,
+2021-22,Middletown School District,MHS - Alternative Education Program 2,,,,0.0
+2021-22,Middletown School District,Virtual Learning Academy - MHS,,,,0.0
+2021-22,Milford School District,The Academy,,,,
+2021-22,Monroe School District,Masuk Alternative Program,,,,
+2021-22,Montville School District,The Palmer School,,,,
+2021-22,Naugatuck School District,Genesis Academy,,,,0.0
+2021-22,New Britain School District,Brookside School,,,,
+2021-22,New Britain School District,The Catalyst Academy,,,,
+2021-22,New Fairfield School District,Alternative Learning Center,,,,
+2021-22,New Haven School District,Gateway to College Program,,,,
+2021-22,New Haven School District,Riverside Education Academy,,,,
+2021-22,Norwalk School District,Norwalk Alternative Opportunity Program,,,,0.0
+2021-22,Norwich Free Academy District,Night School,,,,0.0
+2021-22,Norwich Free Academy District,Wildcat Learning Academy,,,,
+2021-22,Oxford School District,Connections Alternative Learning Center,,,,
+2021-22,Regional School District 07,AIM,,,,
+2021-22,Regional School District 07,Links,,,,
+2021-22,Regional School District 07,STEP,,,,
+2021-22,Regional School District 13,Coginchaug Academy,,,,0.0
+2021-22,Regional School District 15,MIJ Program,,,,
+2021-22,Regional School District 19,E.O. Smith High School at the Depot Campus,,,,
+2021-22,Ridgefield School District,Alternative High School,,,,
+2021-22,Ridgefield School District,District Program RHS,,,,
+2021-22,South Windsor School District,Alternative Education Program,,,,
+2021-22,Southington School District,Karen Smith Academy,,,,
+2021-22,Southington School District,Therapeutic Learning Center (TLC) - SHS,,,,
+2021-22,Stamford School District,Anchor,,,,0.0
+2021-22,Stonington School District,SAILS,,,,0.0
+2021-22,Stratford School District,ALPHA,,,,
+2021-22,Stratford School District,High School Sails,,,,0.0
+2021-22,Thomaston School District,PATHS,,,,
+2021-22,Tolland School District,TALC,,,,0.0
+2021-22,Trumbull School District,REACH,,,,
+2021-22,Trumbull School District,Trumbull Alternative School,,,,
+2021-22,Unified School District #2,Albert J. Solnit - South Campus,,,,
+2021-22,Unified School District #2,Albert J. Solnit Children's Center - North Campus,,,,
+2021-22,Wallingford School District,Inspire High School,,,,
+2021-22,Waterbury School District,Enlightenment School,,,,
+2021-22,Waterbury School District,State Street School,,,,
+2021-22,West Hartford School District,REACH,,,,12.0
+2021-22,West Hartford School District,Strive-West Hartford,,,,10.0
+2021-22,West Haven School District,Blended,,,,
+2021-22,West Haven School District,PACE,,,,
+2021-22,Wilton School District,Genesis,,,,7.0
+2021-22,Windham School District,CORE,,,,
+2021-22,Windsor Locks School District,Pine Meadow Academy,,,,
+2021-22,Windsor School District,Expulsion,,,,
+2021-22,Windsor School District,Spark,,,,
+2021-22,Wolcott School District,Phoenix Program,,,,
+2022-23,Westport School District,Staples High School,602.0,614.0,1216.0,410.0
+2022-23,New Canaan School District,New Canaan High School,599.0,614.0,1213.0,298.0
+2022-23,Wilton School District,Wilton High School,609.0,603.0,1212.0,
+2022-23,Darien School District,Darien High School,598.0,606.0,1204.0,315.0
+2022-23,Weston School District,Weston High School,598.0,578.0,1176.0,169.0
+2022-23,Avon School District,Avon High School,586.0,586.0,1172.0,218.0
+2022-23,Regional School District 18,Lyme-Old Lyme High School,583.0,580.0,1163.0,102.0
+2022-23,Regional School District 09,Joel Barlow High School,577.0,576.0,1153.0,186.0
+2022-23,Ridgefield School District,Ridgefield High School,582.0,570.0,1152.0,
+2022-23,Fairfield School District,Fairfield Ludlowe High School,573.0,565.0,1138.0,400.0
+2022-23,Greenwich School District,Greenwich High School,569.0,569.0,1138.0,623.0
+2022-23,Madison School District,Daniel Hand High School,563.0,575.0,1138.0,210.0
+2022-23,West Hartford School District,Hall High School,565.0,570.0,1135.0,325.0
+2022-23,Guilford School District,Guilford High School,563.0,570.0,1133.0,263.0
+2022-23,Farmington School District,Farmington High School,571.0,561.0,1132.0,
+2022-23,Regional School District 05,Amity Regional High School,559.0,557.0,1116.0,346.0
+2022-23,Glastonbury School District,Glastonbury High School,551.0,556.0,1107.0,
+2022-23,Rocky Hill School District,Rocky Hill High School,545.0,561.0,1106.0,173.0
+2022-23,Canton School District,Canton High School,557.0,546.0,1103.0,101.0
+2022-23,Simsbury School District,Simsbury High School,551.0,551.0,1102.0,313.0
+2022-23,Newtown School District,Newtown High School,545.0,551.0,1096.0,325.0
+2022-23,East Lyme School District,East Lyme High School,551.0,544.0,1095.0,
+2022-23,Tolland School District,Tolland High School,543.0,551.0,1094.0,185.0
+2022-23,Monroe School District,Masuk High School,547.0,545.0,1092.0,
+2022-23,Regional School District 17,Haddam-Killingworth High School,552.0,539.0,1091.0,129.0
+2022-23,Learn,Marine Science Magnet High School,549.0,541.0,1090.0,56.0
+2022-23,Trumbull School District,Trumbull High School,539.0,548.0,1087.0,526.0
+2022-23,Cheshire School District,Cheshire High School,544.0,538.0,1082.0,
+2022-23,South Windsor School District,South Windsor High School,531.0,547.0,1078.0,308.0
+2022-23,Granby School District,Granby Memorial High School,542.0,535.0,1077.0,136.0
+2022-23,East Hartford School District,Connecticut IB Academy,544.0,532.0,1076.0,40.0
+2022-23,Fairfield School District,Fairfield Warde High School,539.0,534.0,1073.0,363.0
+2022-23,Litchfield School District,Litchfield High School,543.0,529.0,1072.0,59.0
+2022-23,Regional School District 08,RHAM High School,540.0,532.0,1072.0,197.0
+2022-23,Regional School District 15,Pomperaug Regional High School,534.0,538.0,1072.0,
+2022-23,Norwalk School District,Center for Global Studies,564.0,507.0,1071.0,61.0
+2022-23,Old Saybrook School District,Old Saybrook Senior High School,534.0,531.0,1065.0,80.0
+2022-23,Stonington School District,Stonington High School,543.0,521.0,1064.0,127.0
+2022-23,West Hartford School District,Conard High School,528.0,532.0,1060.0,355.0
+2022-23,Regional School District 07,Northwestern Regional High School,532.0,527.0,1059.0,122.0
+2022-23,Waterford School District,Waterford High School,536.0,520.0,1056.0,168.0
+2022-23,New Fairfield School District,New Fairfield High School,527.0,528.0,1055.0,173.0
+2022-23,Regional School District 10,Lewis S. Mills High School,535.0,519.0,1054.0,145.0
+2022-23,Regional School District 13,Coginchaug Regional High School,530.0,521.0,1051.0,
+2022-23,Regional School District 16,Woodland Regional High School,524.0,526.0,1050.0,143.0
+2022-23,Colchester School District,Bacon Academy,523.0,524.0,1047.0,152.0
+2022-23,Regional School District 19,E. O. Smith High School,532.0,515.0,1047.0,253.0
+2022-23,Oxford School District,Oxford High School,525.0,520.0,1045.0,
+2022-23,Coventry School District,Coventry High School,522.0,519.0,1041.0,
+2022-23,Suffield School District,Suffield High School,525.0,514.0,1039.0,193.0
+2022-23,Berlin School District,Berlin High School,524.0,512.0,1036.0,188.0
+2022-23,Brookfield School District,Brookfield High School,522.0,514.0,1036.0,224.0
+2022-23,Portland School District,Portland High School,525.0,510.0,1035.0,71.0
+2022-23,Bolton School District,Bolton High School,531.0,503.0,1034.0,44.0
+2022-23,Regional School District 12,Shepaug Valley School,523.0,511.0,1034.0,80.0
+2022-23,East Granby School District,East Granby High School,528.0,505.0,1033.0,47.0
+2022-23,Bethel School District,Bethel High School,528.0,502.0,1030.0,232.0
+2022-23,North Stonington School District,Wheeler High School,518.0,508.0,1026.0,44.0
+2022-23,Regional School District 04,Valley Regional High School,524.0,502.0,1026.0,135.0
+2022-23,Stamford School District,"The Academy of Information, Technology & Engineering",519.0,505.0,1024.0,163.0
+2022-23,East Hampton School District,East Hampton High School,519.0,504.0,1023.0,144.0
+2022-23,Ellington School District,Ellington High School,510.0,513.0,1023.0,
+2022-23,Milford School District,Joseph A. Foran High School,522.0,501.0,1023.0,173.0
+2022-23,Stafford School District,Stafford High School,512.0,511.0,1023.0,98.0
+2022-23,Somers School District,Somers High School,514.0,507.0,1021.0,102.0
+2022-23,Hartford School District,University High School of Science and Engineering,516.0,503.0,1019.0,86.0
+2022-23,Southington School District,Southington High School,508.0,508.0,1016.0,449.0
+2022-23,Newington School District,Newington High School,504.0,509.0,1013.0,308.0
+2022-23,North Haven School District,North Haven High School,506.0,507.0,1013.0,228.0
+2022-23,New Haven School District,Engineering - Science University Magnet School,513.0,499.0,1012.0,70.0
+2022-23,Cromwell School District,Cromwell High School,504.0,507.0,1011.0,135.0
+2022-23,Branford School District,Branford High School,500.0,504.0,1004.0,
+2022-23,Plainville School District,Plainville High School,505.0,499.0,1004.0,157.0
+2022-23,Regional School District 14,Nonnewaug High School,502.0,501.0,1003.0,159.0
+2022-23,Clinton School District,The Morgan School,505.0,497.0,1002.0,119.0
+2022-23,Seymour School District,Seymour High School,508.0,493.0,1001.0,121.0
+2022-23,Groton School District,Robert E. Fitch High School,506.0,494.0,1000.0,221.0
+2022-23,Westbrook School District,Westbrook High School,509.0,491.0,1000.0,48.0
+2022-23,Ledyard School District,Ledyard High School,506.0,492.0,998.0,
+2022-23,New Milford School District,New Milford High School,505.0,493.0,998.0,284.0
+2022-23,Montville School District,Montville High School,508.0,489.0,997.0,
+2022-23,The Woodstock Academy District,The Woodstock Academy,510.0,486.0,996.0,228.0
+2022-23,North Branford School District,North Branford High School,502.0,490.0,992.0,96.0
+2022-23,Shelton School District,Shelton High School,495.0,497.0,992.0,292.0
+2022-23,Regional School District 06,Wamogo Regional High School,502.0,487.0,989.0,85.0
+2022-23,Milford School District,Jonathan Law High School,499.0,489.0,988.0,203.0
+2022-23,Regional School District 11,Parish Hill High School,488.0,499.0,987.0,36.0
+2022-23,Wethersfield School District,Wethersfield High School,495.0,486.0,981.0,262.0
+2022-23,Killingly School District,Killingly High School,497.0,483.0,980.0,146.0
+2022-23,Wallingford School District,Lyman Hall High School,500.0,478.0,978.0,207.0
+2022-23,Wallingford School District,Mark T. Sheehan High School,493.0,480.0,973.0,178.0
+2022-23,Thomaston School District,Thomaston High School,503.0,465.0,968.0,
+2022-23,Enfield School District,Enfield High School,484.0,483.0,967.0,342.0
+2022-23,Eastern Connecticut Regional Educational Service Center (EASTCONN),Quinebaug Middle College,494.0,472.0,966.0,27.0
+2022-23,Watertown School District,Watertown High School,487.0,479.0,966.0,175.0
+2022-23,East Haddam School District,Nathan Hale-Ray High School,492.0,471.0,963.0,62.0
+2022-23,Learn,Three Rivers Middle College Magnet School,493.0,470.0,963.0,
+2022-23,Stamford School District,Westhill High School,486.0,475.0,961.0,425.0
+2022-23,Wolcott School District,Wolcott High School,485.0,473.0,958.0,139.0
+2022-23,Norwalk School District,P-TECH Norwalk,486.0,467.0,953.0,88.0
+2022-23,Lebanon School District,Lyman Memorial High School,484.0,467.0,951.0,83.0
+2022-23,Putnam School District,Putnam High School,489.0,457.0,946.0,52.0
+2022-23,Stratford School District,Stratford High School,473.0,470.0,943.0,242.0
+2022-23,Capitol Region Education Council,Academy of Aerospace and Engineering,473.0,467.0,940.0,105.0
+2022-23,Waterbury School District,Waterbury Arts Magnet School,478.0,461.0,939.0,112.0
+2022-23,Stamford School District,Stamford High School,470.0,467.0,937.0,411.0
+2022-23,Windsor Locks School District,Windsor Locks High School,474.0,463.0,937.0,
+2022-23,Griswold School District,Griswold High School,475.0,461.0,936.0,
+2022-23,Thompson School District,Tourtellotte Memorial High School,481.0,454.0,935.0,50.0
+2022-23,Windsor School District,Windsor High School,474.0,461.0,935.0,267.0
+2022-23,Bristol School District,Bristol Eastern High School,477.0,457.0,934.0,249.0
+2022-23,Connecticut Technical Education and Career System,W. F. Kaynor Technical High School,478.0,454.0,932.0,183.0
+2022-23,Eastern Connecticut Regional Educational Service Center (EASTCONN),Arts at the Capitol Theater Magnet School (ACT),503.0,429.0,932.0,22.0
+2022-23,Plymouth School District,Terryville High School,472.0,460.0,932.0,98.0
+2022-23,Vernon School District,Rockville High School,470.0,455.0,925.0,
+2022-23,Connecticut Technical Education and Career System,Henry Abbott Technical High School,471.0,453.0,924.0,163.0
+2022-23,Regional School District 01,Housatonic Valley Regional High School,478.0,446.0,924.0,58.0
+2022-23,Stratford School District,Bunnell High School,463.0,460.0,923.0,286.0
+2022-23,The Gilbert School District,The Gilbert School,464.0,459.0,923.0,63.0
+2022-23,Bristol School District,Bristol Central High School,470.0,452.0,922.0,278.0
+2022-23,Bridgeport School District,"Aerospace/Hydrospace, Engineering and Physical Sciences Magnet High School",467.0,451.0,918.0,63.0
+2022-23,Hamden School District,Hamden High School,467.0,451.0,918.0,382.0
+2022-23,Connecticut Technical Education and Career System,Norwich Technical High School,465.0,452.0,917.0,163.0
+2022-23,Middletown School District,Middletown High School,469.0,445.0,914.0,270.0
+2022-23,Norwich Free Academy District,Norwich Free Academy,463.0,451.0,914.0,441.0
+2022-23,New Haven School District,Sound School,471.0,442.0,913.0,77.0
+2022-23,Bridgeport School District,Information Technology & Software Engineering Magnet High School,470.0,442.0,912.0,97.0
+2022-23,Hartford School District,Great Path Academy at CT State Manchester,468.0,442.0,910.0,70.0
+2022-23,Bridgeport School District,"Biotechnology, Research & Zoological Studies Magnet High School",461.0,447.0,908.0,79.0
+2022-23,Connecticut Technical Education and Career System,H. C. Wilcox Technical High School,462.0,446.0,908.0,172.0
+2022-23,New London School District,Science and Technology Magnet Pathway for High School Grades,450.0,453.0,903.0,42.0
+2022-23,Manchester School District,Manchester High School,457.0,444.0,901.0,319.0
+2022-23,Norwalk School District,Brien McMahon High School,459.0,441.0,900.0,424.0
+2022-23,Connecticut Technical Education and Career System,Emmett O'Brien Technical High School,463.0,433.0,896.0,180.0
+2022-23,Connecticut Technical Education and Career System,Windham Technical High School,452.0,442.0,894.0,110.0
+2022-23,Capitol Region Education Council,Academy of Science and Innovation,464.0,427.0,891.0,85.0
+2022-23,East Hartford School District,East Hartford High School,452.0,438.0,890.0,349.0
+2022-23,East Haven School District,East Haven High School,457.0,432.0,889.0,191.0
+2022-23,Elm City College Preparatory School District,Elm City College Preparatory School,448.0,441.0,889.0,47.0
+2022-23,Waterbury School District,Waterbury Career Academy,449.0,440.0,889.0,186.0
+2022-23,Torrington School District,Torrington High School,460.0,428.0,888.0,208.0
+2022-23,Plainfield School District,Plainfield High School,460.0,427.0,887.0,112.0
+2022-23,Danbury School District,Danbury High School,450.0,436.0,886.0,722.0
+2022-23,East Windsor School District,East Windsor High School,450.0,435.0,885.0,59.0
+2022-23,Hartford School District,Hartford Magnet Trinity College Academy,454.0,431.0,885.0,107.0
+2022-23,Naugatuck School District,Naugatuck High School,453.0,432.0,885.0,
+2022-23,Connecticut Technical Education and Career System,Ella T. Grasso Technical High School,448.0,433.0,881.0,155.0
+2022-23,Connecticut Technical Education and Career System,H. H. Ellis Technical High School,449.0,431.0,880.0,156.0
+2022-23,West Haven School District,West Haven High School,448.0,431.0,879.0,388.0
+2022-23,Meriden School District,Francis T. Maloney High School,455.0,423.0,878.0,270.0
+2022-23,Connecticut Technical Education and Career System,Oliver Wolcott Technical High School,444.0,433.0,877.0,143.0
+2022-23,New Haven School District,New Haven Academy,450.0,427.0,877.0,70.0
+2022-23,Ansonia School District,Ansonia High School,444.0,431.0,875.0,128.0
+2022-23,Norwalk School District,Norwalk High School,435.0,439.0,874.0,348.0
+2022-23,Hartford School District,Kinsella Magnet School of Performing Arts: High School Campus,458.0,415.0,873.0,24.0
+2022-23,Goodwin University Educational Services (GUES),Connecticut River Academy at Goodwin University,453.0,419.0,872.0,99.0
+2022-23,New Haven School District,Cooperative High School - Inter-District Magnet,444.0,426.0,870.0,106.0
+2022-23,Explorations District,Explorations,452.0,416.0,868.0,23.0
+2022-23,Capital Preparatory Harbor School District,Capital Preparatory Harbor School,427.0,440.0,867.0,54.0
+2022-23,Hartford School District,Pathways Academy of Technology and Design,432.0,435.0,867.0,86.0
+2022-23,Amistad Academy District,Amistad Academy,432.0,430.0,862.0,63.0
+2022-23,Hartford School District,Sport and Medical Sciences Academy,433.0,425.0,858.0,64.0
+2022-23,Bloomfield School District,Bloomfield High School,435.0,421.0,856.0,95.0
+2022-23,Bridgeport School District,Central High School,446.0,409.0,855.0,310.0
+2022-23,Capitol Region Education Council,Greater Hartford Academy of the Arts High School - Full Day,441.0,412.0,853.0,78.0
+2022-23,Derby School District,Derby High School,441.0,412.0,853.0,84.0
+2022-23,Meriden School District,Orville H. Platt High School,438.0,413.0,851.0,245.0
+2022-23,Capitol Region Education Council,Academy of International Studies 6-12,422.0,427.0,849.0,69.0
+2022-23,Achievement First Bridgeport Academy District,Achievement First Bridgeport Academy,430.0,418.0,848.0,46.0
+2022-23,Connecticut Technical Education and Career System,Vinal Technical High School,427.0,420.0,847.0,101.0
+2022-23,The Bridge Academy District,The Bridge Academy,418.0,427.0,845.0,40.0
+2022-23,Connecticut Technical Education and Career System,Platt Technical High School,429.0,412.0,841.0,194.0
+2022-23,Hartford School District,Classical Magnet School,442.0,398.0,840.0,70.0
+2022-23,New Britain School District,New Britain High School,426.0,412.0,838.0,425.0
+2022-23,New Haven School District,Wilbur Cross High School,427.0,410.0,837.0,265.0
+2022-23,Connecticut Technical Education and Career System,Howell Cheney Technical High School,416.0,420.0,836.0,150.0
+2022-23,Capitol Region Education Council,Academy of Computer Science and Engineering,430.0,405.0,835.0,69.0
+2022-23,Connecticut Technical Education and Career System,Bullard-Havens Technical High School,426.0,409.0,835.0,197.0
+2022-23,Connecticut Technical Education and Career System,Eli Whitney Technical High School,433.0,394.0,827.0,135.0
+2022-23,Connecticut Technical Education and Career System,J. M. Wright Technical High School,423.0,402.0,825.0,104.0
+2022-23,New Haven School District,Hill Regional Career High School,419.0,405.0,824.0,141.0
+2022-23,New Haven School District,Metropolitan Business Academy,419.0,405.0,824.0,84.0
+2022-23,Common Ground High School District,Common Ground High School,416.0,404.0,820.0,43.0
+2022-23,Connecticut Technical Education and Career System,E. C. Goodwin Technical High School,418.0,394.0,812.0,139.0
+2022-23,Achievement First Hartford Academy District,Achievement First Hartford Academy,394.0,412.0,806.0,61.0
+2022-23,Great Oaks Charter School District,Great Oaks Charter School,405.0,399.0,804.0,55.0
+2022-23,New London School District,New London High School,405.0,397.0,802.0,111.0
+2022-23,Waterbury School District,John F. Kennedy High School,411.0,391.0,802.0,268.0
+2022-23,Waterbury School District,Crosby High School,405.0,392.0,797.0,312.0
+2022-23,New Haven School District,High School In The Community,405.0,386.0,791.0,59.0
+2022-23,New Haven School District,James Hillhouse High School,407.0,384.0,791.0,174.0
+2022-23,Bridgeport School District,Bridgeport Military Academy,405.0,377.0,782.0,65.0
+2022-23,Windham School District,Windham High School,398.0,384.0,782.0,
+2022-23,New Britain School District,New Britain High School Satellite Careers Academy,397.0,380.0,777.0,72.0
+2022-23,Connecticut Technical Education and Career System,A. I. Prince Technical High School,397.0,379.0,776.0,176.0
+2022-23,Hartford School District,Hartford Public High School,392.0,384.0,776.0,99.0
+2022-23,Hartford School District,Capital Preparatory Magnet School,392.0,382.0,774.0,33.0
+2022-23,Waterbury School District,Wilby High School,393.0,381.0,774.0,233.0
+2022-23,Bridgeport School District,Warren Harding High School,398.0,373.0,771.0,244.0
+2022-23,New London School District,New London Visual and Performing Arts Magnet Pathway,389.0,378.0,767.0,
+2022-23,Norwich Free Academy District,Compass,391.0,373.0,764.0,26.0
+2022-23,Hartford School District,Bulkeley High School,382.0,376.0,758.0,103.0
+2022-23,Hartford School District,Weaver High School,380.0,370.0,750.0,102.0
+2022-23,Bridgeport School District,Bassick High School,368.0,363.0,731.0,215.0
+2022-23,East Hartford School District,Synergy Alternative Program,366.0,359.0,725.0,35.0
+2022-23,Ansonia School District,P.A.C.E. (Positive And Creative Education),,,,8.0
+2022-23,Area Cooperative Educational Services,Center for Autism Spectrum and Development Disorders,,,,0.0
+2022-23,Area Cooperative Educational Services,The Bridge at ACES,,,,0.0
+2022-23,Area Cooperative Educational Services,Whitney Academy,,,,
+2022-23,Area Cooperative Educational Services,Whitney High School North,,,,
+2022-23,Bloomfield School District,Global Experience Magnet School,,,,20.0
+2022-23,Branford School District,Branford High School Atlas Program,,,,
+2022-23,Bristol School District,ACCESS,,,,0.0
+2022-23,Bristol School District,Bristol Preparatory Academy,,,,11.0
+2022-23,Bristol School District,Destinations Attendance Recovery,,,,0.0
+2022-23,Capitol Region Education Council,CREC Impact Academy,,,,10.0
+2022-23,Capitol Region Education Council,Farmington Valley Regional Diagnostic Center,,,,
+2022-23,Capitol Region Education Council,John J. Allison Polaris Center,,,,
+2022-23,Capitol Region Education Council,River Street School,,,,0.0
+2022-23,Cheshire School District,Humiston Alternative School,,,,
+2022-23,Cooperative Educational Services,Merit Academy,,,,12.0
+2022-23,Coventry School District,Coventry Academy,,,,
+2022-23,Danbury School District,Alternative Center For Excellence,,,,13.0
+2022-23,Derby School District,RAISE Academy,,,,0.0
+2022-23,East Hampton School District,The Learning Center at East Hampton,,,,0.0
+2022-23,East Hartford School District,Woodland School,,,,14.0
+2022-23,East Lyme School District,Coastal Connections,,,,
+2022-23,Eastern Connecticut Regional Educational Service Center (EASTCONN),EastConn Special Education,,,,6.0
+2022-23,EdAdvance,ACCESS Middle and High School,,,,
+2022-23,EdAdvance,Steps Middle and High School,,,,
+2022-23,EdAdvance,Steps-Expelled Student,,,,
+2022-23,Ellington School District,"BASES - Behavioral, Academic, Social and Emotional Support Program",,,,
+2022-23,Enfield School District,Eagle Academy - High,,,,
+2022-23,Enfield School District,Enfield Alternative Education Program,,,,
+2022-23,Fairfield School District,Walter Fitzgerald Campus,,,,10.0
+2022-23,Farmington School District,Farmington Alternative High School,,,,
+2022-23,Glastonbury School District,Links Academy,,,,
+2022-23,Greenwich School District,Windrose,,,,7.0
+2022-23,Griswold School District,Griswold Soule Street Academy,,,,
+2022-23,Groton School District,New Beginnings Alternative Program,,,,0.0
+2022-23,Hamden School District,Hamden Collaborative Learning Center,,,,14.0
+2022-23,Hartford School District,New Visions,,,,6.0
+2022-23,Hartford School District,RISE - Hartford Public High School,,,,
+2022-23,Hartford School District,Student Engagement Academy,,,,
+2022-23,Hartford School District,iGOAL 1 - HPHS,,,,
+2022-23,Highville Charter School District,Highville Charter School,,,,15.0
+2022-23,Jumoke Academy District,Jumoke Academy,,,,
+2022-23,Learn,LEARN SAILS Program,,,,
+2022-23,Ledyard School District,Ledyard Transition Academy,,,,
+2022-23,Manchester School District,Manchester High School-Site 2,,,,
+2022-23,Manchester School District,Manchester Regional Academy,,,,
+2022-23,Manchester School District,New Horizons,,,,0.0
+2022-23,Meriden School District,STARS - HS,,,,0.0
+2022-23,Meriden School District,Success Academy,,,,10.0
+2022-23,Meriden School District,TLC - MHS,,,,
+2022-23,Meriden School District,TLC - PHS,,,,0.0
+2022-23,Meriden School District,TSC - MHS,,,,0.0
+2022-23,Meriden School District,TSC - PHS,,,,0.0
+2022-23,Meriden School District,Venture Academy,,,,
+2022-23,Middletown School District,Evening Program - MHS,,,,
+2022-23,Middletown School District,MHS - Alternative Education Program 2,,,,0.0
+2022-23,Middletown School District,Virtual Learning Academy - MHS,,,,
+2022-23,Milford School District,The Academy,,,,12.0
+2022-23,Monroe School District,Masuk Alternative Program,,,,
+2022-23,Montville School District,The Palmer School,,,,
+2022-23,Naugatuck School District,Genesis Academy,,,,
+2022-23,New Britain School District,Brookside School,,,,
+2022-23,New Britain School District,The Catalyst Academy,,,,
+2022-23,New Fairfield School District,Alternative Learning Center,,,,0.0
+2022-23,New Haven School District,Gateway to College Program,,,,15.0
+2022-23,New Haven School District,Riverside Education Academy,,,,6.0
+2022-23,New London School District,Bennie Dover Jackson Middle School,,,,
+2022-23,Norwich Free Academy District,Night School,,,,
+2022-23,Norwich Free Academy District,Wildcat Learning Academy,,,,
+2022-23,Oxford School District,Connections Alternative Learning Center,,,,
+2022-23,Regional School District 07,AIM,,,,
+2022-23,Regional School District 07,Links,,,,
+2022-23,Regional School District 07,STEP,,,,
+2022-23,Regional School District 13,Coginchaug Academy,,,,
+2022-23,Regional School District 15,MIJ Program,,,,
+2022-23,Regional School District 19,E.O. Smith High School at the Depot Campus,,,,7.0
+2022-23,Ridgefield School District,Alternative High School,,,,
+2022-23,South Windsor School District,Alternative Education Program,,,,6.0
+2022-23,Southington School District,Karen Smith Academy,,,,
+2022-23,Southington School District,Therapeutic Learning Center (TLC) - SHS,,,,
+2022-23,Stamford School District,Anchor,,,,
+2022-23,Stamford School District,"The Academy of Information, Technology, & Engineering ARBOR",,,,
+2022-23,Stonington School District,SAILS,,,,
+2022-23,Stonington School District,The Learning Annex,,,,
+2022-23,Stratford School District,ALPHA,,,,11.0
+2022-23,Stratford School District,High School Sails,,,,0.0
+2022-23,Thomaston School District,PATHS,,,,
+2022-23,Trumbull School District,REACH,,,,
+2022-23,Trumbull School District,Trumbull Alternative School,,,,
+2022-23,Unified School District #2,Albert J. Solnit - South Campus,,,,6.0
+2022-23,Unified School District #2,Albert J. Solnit Children's Center - North Campus,,,,6.0
+2022-23,Vernon School District,Park Street Learning Center (PSLC),,,,
+2022-23,Wallingford School District,Inspire High School,,,,0.0
+2022-23,Waterbury School District,Enlightenment School,,,,
+2022-23,Waterbury School District,State Street School,,,,
+2022-23,Waterbury School District,Wilby ESC,,,,0.0
+2022-23,West Hartford School District,REACH,,,,
+2022-23,West Hartford School District,Strive-West Hartford,,,,
+2022-23,West Haven School District,Blended,,,,
+2022-23,West Haven School District,PACE,,,,
+2022-23,Wilton School District,Genesis,,,,
+2022-23,Windham School District,CORE,,,,
+2022-23,Windsor Locks School District,Pine Meadow Academy,,,,
+2022-23,Windsor School District,Spark,,,,8.0
+2022-23,Wolcott School District,Phoenix Program,,,,0.0
+2023-24,Westport School District,Staples High School,612.0,602.0,1214.0,401.0
+2023-24,Wilton School District,Wilton High School,607.0,601.0,1208.0,
+2023-24,Darien School District,Darien High School,606.0,595.0,1201.0,330.0
+2023-24,New Canaan School District,New Canaan High School,600.0,590.0,1190.0,313.0
+2023-24,Ridgefield School District,Ridgefield High School,590.0,574.0,1164.0,
+2023-24,Weston School District,Weston High School,600.0,562.0,1162.0,178.0
+2023-24,Greenwich School District,Greenwich High School,580.0,568.0,1148.0,649.0
+2023-24,Fairfield School District,Fairfield Ludlowe High School,586.0,560.0,1146.0,334.0
+2023-24,Madison School District,Daniel Hand High School,570.0,571.0,1141.0,190.0
+2023-24,Avon School District,Avon High School,576.0,556.0,1132.0,229.0
+2023-24,Simsbury School District,Simsbury High School,574.0,555.0,1129.0,299.0
+2023-24,Glastonbury School District,Glastonbury High School,568.0,558.0,1126.0,451.0
+2023-24,West Hartford School District,Hall High School,573.0,552.0,1125.0,346.0
+2023-24,Regional School District 09,Joel Barlow High School,569.0,553.0,1122.0,186.0
+2023-24,Regional School District 18,Lyme-Old Lyme High School,569.0,551.0,1120.0,93.0
+2023-24,Farmington School District,Farmington High School,568.0,547.0,1115.0,311.0
+2023-24,Guilford School District,Guilford High School,561.0,545.0,1106.0,266.0
+2023-24,South Windsor School District,South Windsor High School,547.0,543.0,1090.0,
+2023-24,Trumbull School District,Trumbull High School,546.0,544.0,1090.0,544.0
+2023-24,Cheshire School District,Cheshire High School,554.0,535.0,1089.0,
+2023-24,East Hartford School District,Connecticut IB Academy,553.0,535.0,1088.0,44.0
+2023-24,Granby School District,Granby Memorial High School,562.0,526.0,1088.0,137.0
+2023-24,Regional School District 05,Amity Regional High School,554.0,533.0,1087.0,322.0
+2023-24,Regional School District 15,Pomperaug Regional High School,540.0,544.0,1084.0,242.0
+2023-24,Regional School District 17,Haddam-Killingworth High School,548.0,536.0,1084.0,125.0
+2023-24,Stonington School District,Stonington High School,559.0,525.0,1084.0,161.0
+2023-24,Newtown School District,Newtown High School,548.0,535.0,1083.0,323.0
+2023-24,East Lyme School District,East Lyme High School,559.0,519.0,1078.0,203.0
+2023-24,Canton School District,Canton High School,552.0,523.0,1075.0,102.0
+2023-24,Waterford School District,Waterford High School,543.0,530.0,1073.0,169.0
+2023-24,Fairfield School District,Fairfield Warde High School,547.0,524.0,1071.0,313.0
+2023-24,West Hartford School District,Conard High School,544.0,524.0,1068.0,347.0
+2023-24,Ellington School District,Ellington High School,543.0,522.0,1065.0,152.0
+2023-24,Norwalk School District,Center for Global Studies,552.0,511.0,1063.0,67.0
+2023-24,Bolton School District,Bolton High School,536.0,525.0,1061.0,48.0
+2023-24,Regional School District 08,RHAM High School,536.0,525.0,1061.0,188.0
+2023-24,Old Saybrook School District,Old Saybrook Senior High School,545.0,515.0,1060.0,84.0
+2023-24,Tolland School District,Tolland High School,535.0,523.0,1058.0,
+2023-24,North Stonington School District,Wheeler High School,536.0,515.0,1051.0,57.0
+2023-24,Regional School District 19,E. O. Smith High School,539.0,510.0,1049.0,264.0
+2023-24,Suffield School District,Suffield High School,539.0,510.0,1049.0,157.0
+2023-24,East Granby School District,East Granby High School,538.0,509.0,1047.0,67.0
+2023-24,Regional School District 12,Shepaug Valley School,540.0,504.0,1044.0,84.0
+2023-24,Brookfield School District,Brookfield High School,534.0,508.0,1042.0,216.0
+2023-24,Learn,Marine Science Magnet High School,541.0,501.0,1042.0,65.0
+2023-24,Cromwell School District,Cromwell High School,532.0,509.0,1041.0,126.0
+2023-24,Somers School District,Somers High School,537.0,504.0,1041.0,93.0
+2023-24,Learn,Three Rivers Middle College Magnet School,548.0,491.0,1039.0,35.0
+2023-24,Monroe School District,Masuk High School,532.0,507.0,1039.0,
+2023-24,New Haven School District,Engineering - Science University Magnet School,541.0,497.0,1038.0,83.0
+2023-24,Coventry School District,Coventry High School,530.0,506.0,1036.0,
+2023-24,New Fairfield School District,New Fairfield High School,528.0,507.0,1035.0,171.0
+2023-24,Rocky Hill School District,Rocky Hill High School,516.0,519.0,1035.0,160.0
+2023-24,Regional School District 13,Coginchaug Regional High School,532.0,501.0,1033.0,98.0
+2023-24,Bethel School District,Bethel High School,521.0,511.0,1032.0,
+2023-24,Regional School District 10,Lewis S. Mills High School,540.0,489.0,1029.0,163.0
+2023-24,Litchfield School District,Litchfield High School,530.0,498.0,1028.0,50.0
+2023-24,Regional School District 11,Parish Hill High School,534.0,492.0,1026.0,29.0
+2023-24,Berlin School District,Berlin High School,521.0,500.0,1021.0,235.0
+2023-24,Regional School District 07,Northwestern Regional High School,521.0,499.0,1020.0,152.0
+2023-24,East Hampton School District,East Hampton High School,529.0,490.0,1019.0,
+2023-24,Shelton School District,Shelton High School,514.0,505.0,1019.0,337.0
+2023-24,Oxford School District,Oxford High School,511.0,506.0,1017.0,
+2023-24,Southington School District,Southington High School,518.0,498.0,1016.0,458.0
+2023-24,North Haven School District,North Haven High School,516.0,498.0,1014.0,245.0
+2023-24,Milford School District,Joseph A. Foran High School,513.0,498.0,1011.0,170.0
+2023-24,Colchester School District,Bacon Academy,512.0,498.0,1010.0,132.0
+2023-24,Regional School District 16,Woodland Regional High School,514.0,495.0,1009.0,150.0
+2023-24,Hartford School District,University High School of Science and Engineering,503.0,504.0,1007.0,86.0
+2023-24,Westbrook School District,Westbrook High School,508.0,498.0,1006.0,44.0
+2023-24,East Haddam School District,Nathan Hale-Ray High School,527.0,477.0,1004.0,65.0
+2023-24,Branford School District,Branford High School,512.0,491.0,1003.0,177.0
+2023-24,The Woodstock Academy District,The Woodstock Academy,518.0,484.0,1002.0,246.0
+2023-24,Regional School District 14,Nonnewaug High School,502.0,499.0,1001.0,147.0
+2023-24,Wethersfield School District,Wethersfield High School,510.0,490.0,1000.0,283.0
+2023-24,Regional School District 06,Wamogo Regional High School,513.0,486.0,999.0,83.0
+2023-24,Milford School District,Jonathan Law High School,510.0,484.0,994.0,192.0
+2023-24,Newington School District,Newington High School,503.0,490.0,993.0,307.0
+2023-24,Clinton School District,The Morgan School,500.0,492.0,992.0,125.0
+2023-24,New Milford School District,New Milford High School,510.0,478.0,988.0,299.0
+2023-24,Norwalk School District,P-TECH Norwalk,504.0,484.0,988.0,104.0
+2023-24,Plainville School District,Plainville High School,499.0,489.0,988.0,144.0
+2023-24,Wolcott School District,Wolcott High School,505.0,481.0,986.0,
+2023-24,Stamford School District,"The Academy of Information, Technology & Engineering",511.0,470.0,981.0,133.0
+2023-24,Enfield School District,Enfield High School,498.0,481.0,979.0,
+2023-24,Portland School District,Portland High School,502.0,477.0,979.0,79.0
+2023-24,Regional School District 04,Valley Regional High School,499.0,479.0,978.0,107.0
+2023-24,Seymour School District,Seymour High School,500.0,478.0,978.0,161.0
+2023-24,Ledyard School District,Ledyard High School,503.0,474.0,977.0,173.0
+2023-24,North Branford School District,North Branford High School,496.0,481.0,977.0,96.0
+2023-24,Thomaston School District,Thomaston High School,499.0,477.0,976.0,
+2023-24,Eastern Connecticut Regional Educational Service Center (EASTCONN),Quinebaug Middle College,510.0,458.0,968.0,35.0
+2023-24,Lebanon School District,Lyman Memorial High School,505.0,462.0,967.0,79.0
+2023-24,Windsor Locks School District,Windsor Locks High School,495.0,472.0,967.0,99.0
+2023-24,Stafford School District,Stafford High School,485.0,481.0,966.0,76.0
+2023-24,Regional School District 01,Housatonic Valley Regional High School,495.0,465.0,960.0,90.0
+2023-24,Wallingford School District,Mark T. Sheehan High School,491.0,466.0,957.0,175.0
+2023-24,Windsor School District,Windsor High School,490.0,467.0,957.0,239.0
+2023-24,Wallingford School District,Lyman Hall High School,489.0,462.0,951.0,213.0
+2023-24,Groton School District,Robert E. Fitch High School,482.0,467.0,949.0,
+2023-24,New Haven School District,Sound School,495.0,452.0,947.0,75.0
+2023-24,Montville School District,Montville High School,487.0,458.0,945.0,
+2023-24,Hamden School District,Hamden High School,483.0,456.0,939.0,365.0
+2023-24,The Gilbert School District,The Gilbert School,481.0,453.0,934.0,87.0
+2023-24,Stamford School District,Stamford High School,476.0,456.0,932.0,460.0
+2023-24,Connecticut Technical Education and Career System,Henry Abbott Technical High School,473.0,457.0,930.0,165.0
+2023-24,Bristol School District,Bristol Eastern High School,472.0,455.0,927.0,270.0
+2023-24,Vernon School District,Rockville High School,475.0,450.0,925.0,235.0
+2023-24,Killingly School District,Killingly High School,481.0,441.0,922.0,162.0
+2023-24,Watertown School District,Watertown High School,481.0,437.0,918.0,178.0
+2023-24,Griswold School District,Griswold High School,469.0,447.0,916.0,
+2023-24,Eastern Connecticut Regional Educational Service Center (EASTCONN),Arts at the Capitol Theater Magnet School (ACT),489.0,426.0,915.0,
+2023-24,Stamford School District,Westhill High School,466.0,449.0,915.0,533.0
+2023-24,Plainfield School District,Plainfield High School,480.0,434.0,914.0,94.0
+2023-24,Bridgeport School District,"Aerospace/Hydrospace, Engineering and Physical Sciences Magnet High School",458.0,453.0,911.0,71.0
+2023-24,Norwich Free Academy District,Norwich Free Academy,469.0,442.0,911.0,529.0
+2023-24,Torrington School District,Torrington High School,463.0,448.0,911.0,220.0
+2023-24,New Haven School District,Cooperative High School - Inter-District Magnet,476.0,434.0,910.0,108.0
+2023-24,Thompson School District,Tourtellotte Memorial High School,473.0,435.0,908.0,49.0
+2023-24,Connecticut Technical Education and Career System,Norwich Technical High School,460.0,447.0,907.0,147.0
+2023-24,Waterbury School District,Waterbury Career Academy,467.0,440.0,907.0,184.0
+2023-24,Plymouth School District,Terryville High School,463.0,443.0,906.0,66.0
+2023-24,Hartford School District,Hartford Magnet Trinity College Academy,467.0,435.0,902.0,106.0
+2023-24,Waterbury School District,Waterbury Arts Magnet School,465.0,436.0,901.0,108.0
+2023-24,Manchester School District,Manchester High School,456.0,444.0,900.0,368.0
+2023-24,Capitol Region Education Council,Academy of Science and Innovation,474.0,425.0,899.0,99.0
+2023-24,Bristol School District,Bristol Central High School,453.0,444.0,897.0,266.0
+2023-24,New Haven School District,New Haven Academy,460.0,437.0,897.0,68.0
+2023-24,Capital Preparatory Harbor School District,Capital Preparatory Harbor School,459.0,437.0,896.0,37.0
+2023-24,Hartford School District,Pathways Academy of Technology and Design,451.0,442.0,893.0,81.0
+2023-24,Hartford School District,Sport and Medical Sciences Academy,446.0,447.0,893.0,50.0
+2023-24,Capitol Region Education Council,Academy of Aerospace and Engineering,467.0,425.0,892.0,90.0
+2023-24,Connecticut Technical Education and Career System,Ella T. Grasso Technical High School,455.0,436.0,891.0,155.0
+2023-24,Connecticut Technical Education and Career System,H. C. Wilcox Technical High School,450.0,440.0,890.0,170.0
+2023-24,East Haven School District,East Haven High School,452.0,438.0,890.0,178.0
+2023-24,Common Ground High School District,Common Ground High School,455.0,434.0,889.0,46.0
+2023-24,Middletown School District,Middletown High School,461.0,428.0,889.0,296.0
+2023-24,Norwalk School District,Norwalk High School,441.0,448.0,889.0,343.0
+2023-24,Meriden School District,Francis T. Maloney High School,457.0,431.0,888.0,306.0
+2023-24,Norwalk School District,Brien McMahon High School,445.0,443.0,888.0,354.0
+2023-24,Bridgeport School District,"Biotechnology, Research & Zoological Studies Magnet High School",464.0,422.0,886.0,104.0
+2023-24,Bridgeport School District,Information Technology & Software Engineering Magnet High School,460.0,425.0,885.0,109.0
+2023-24,Elm City College Preparatory School District,Elm City College Preparatory School,463.0,422.0,885.0,37.0
+2023-24,Connecticut Technical Education and Career System,Oliver Wolcott Technical High School,449.0,429.0,878.0,156.0
+2023-24,Stratford School District,Stratford High School,449.0,429.0,878.0,270.0
+2023-24,Connecticut Technical Education and Career System,W. F. Kaynor Technical High School,450.0,426.0,876.0,192.0
+2023-24,Connecticut Technical Education and Career System,Windham Technical High School,452.0,423.0,875.0,114.0
+2023-24,East Windsor School District,East Windsor High School,445.0,430.0,875.0,57.0
+2023-24,Putnam School District,Putnam High School,451.0,424.0,875.0,63.0
+2023-24,Stratford School District,Bunnell High School,449.0,426.0,875.0,260.0
+2023-24,Hartford School District,Great Path Academy at CT State Manchester,458.0,416.0,874.0,68.0
+2023-24,Connecticut Technical Education and Career System,H. H. Ellis Technical High School,446.0,426.0,872.0,153.0
+2023-24,New London School District,Science and Technology Magnet Pathway for High School Grades,453.0,418.0,871.0,47.0
+2023-24,Amistad Academy District,Amistad Academy,452.0,418.0,870.0,54.0
+2023-24,East Hartford School District,East Hartford High School,440.0,428.0,868.0,419.0
+2023-24,West Haven School District,West Haven High School,441.0,425.0,866.0,415.0
+2023-24,Naugatuck School District,Naugatuck High School,445.0,417.0,862.0,311.0
+2023-24,Ansonia School District,Ansonia High School,443.0,415.0,858.0,130.0
+2023-24,Bloomfield School District,Bloomfield High School,441.0,416.0,857.0,136.0
+2023-24,Hartford School District,Classical Magnet School,436.0,421.0,857.0,69.0
+2023-24,Achievement First Bridgeport Academy District,Achievement First Bridgeport Academy,435.0,421.0,856.0,49.0
+2023-24,Capitol Region Education Council,Greater Hartford Academy of the Arts High School - Full Day,445.0,411.0,856.0,69.0
+2023-24,Danbury School District,Danbury High School,433.0,420.0,853.0,840.0
+2023-24,The Bridge Academy District,The Bridge Academy,429.0,422.0,851.0,41.0
+2023-24,Connecticut Technical Education and Career System,Emmett O'Brien Technical High School,430.0,415.0,845.0,150.0
+2023-24,Derby School District,Derby High School,440.0,399.0,839.0,
+2023-24,Goodwin University Educational Services (GUES),Connecticut River Academy at Goodwin University,438.0,398.0,836.0,92.0
+2023-24,Bloomfield School District,Global Experience Magnet School,436.0,399.0,835.0,21.0
+2023-24,Hartford School District,Capital Preparatory Magnet School,427.0,407.0,834.0,23.0
+2023-24,New Britain School District,New Britain High School,429.0,405.0,834.0,455.0
+2023-24,Bridgeport School District,Central High School,429.0,403.0,832.0,337.0
+2023-24,Meriden School District,Orville H. Platt High School,422.0,408.0,830.0,272.0
+2023-24,Achievement First Hartford Academy District,Achievement First Hartford Academy,411.0,414.0,825.0,60.0
+2023-24,Capitol Region Education Council,Academy of Computer Science and Engineering,426.0,397.0,823.0,83.0
+2023-24,Connecticut Technical Education and Career System,Howell Cheney Technical High School,419.0,404.0,823.0,154.0
+2023-24,New Haven School District,Hill Regional Career High School,421.0,402.0,823.0,138.0
+2023-24,Connecticut Technical Education and Career System,Vinal Technical High School,416.0,401.0,817.0,131.0
+2023-24,New Haven School District,Metropolitan Business Academy,424.0,390.0,814.0,80.0
+2023-24,Connecticut Technical Education and Career System,Bullard-Havens Technical High School,415.0,398.0,813.0,199.0
+2023-24,Windham School District,Windham High School,419.0,389.0,808.0,
+2023-24,New Haven School District,Wilbur Cross High School,413.0,393.0,806.0,314.0
+2023-24,Connecticut Technical Education and Career System,E. C. Goodwin Technical High School,417.0,386.0,803.0,151.0
+2023-24,New Haven School District,James Hillhouse High School,412.0,390.0,802.0,154.0
+2023-24,Explorations District,Explorations,419.0,381.0,800.0,20.0
+2023-24,Connecticut Technical Education and Career System,Platt Technical High School,404.0,392.0,796.0,184.0
+2023-24,New Haven School District,High School In The Community,409.0,387.0,796.0,53.0
+2023-24,Connecticut Technical Education and Career System,J. M. Wright Technical High School,415.0,379.0,794.0,110.0
+2023-24,Capitol Region Education Council,Academy of International Studies 6-12,406.0,375.0,781.0,64.0
+2023-24,Connecticut Technical Education and Career System,Eli Whitney Technical High School,396.0,385.0,781.0,148.0
+2023-24,Waterbury School District,Crosby High School,404.0,376.0,780.0,315.0
+2023-24,Danbury School District,Alternative Center For Excellence,395.0,379.0,774.0,24.0
+2023-24,Waterbury School District,John F. Kennedy High School,398.0,373.0,771.0,287.0
+2023-24,Bridgeport School District,Bridgeport Military Academy,400.0,357.0,757.0,
+2023-24,Bridgeport School District,Warren Harding High School,387.0,370.0,757.0,204.0
+2023-24,Great Oaks Charter School District,Great Oaks Charter School,382.0,375.0,757.0,77.0
+2023-24,Bristol School District,Bristol Preparatory Academy,393.0,363.0,756.0,23.0
+2023-24,Waterbury School District,Wilby High School,381.0,372.0,753.0,259.0
+2023-24,New London School District,New London Visual and Performing Arts Magnet Pathway,382.0,367.0,749.0,20.0
+2023-24,Connecticut Technical Education and Career System,A. I. Prince Technical High School,376.0,370.0,746.0,130.0
+2023-24,Hartford School District,Bulkeley High School,367.0,360.0,727.0,104.0
+2023-24,New London School District,New London High School,361.0,364.0,725.0,111.0
+2023-24,Hartford School District,Hartford Public High School,351.0,368.0,719.0,113.0
+2023-24,New Britain School District,New Britain High School Satellite Careers Academy,367.0,329.0,696.0,64.0
+2023-24,Bridgeport School District,Bassick High School,344.0,348.0,692.0,195.0
+2023-24,Hartford School District,Weaver High School,349.0,340.0,689.0,159.0
+2023-24,East Hartford School District,Synergy Alternative Program,313.0,291.0,604.0,39.0
+2023-24,Ansonia School District,P.A.C.E. (Positive And Creative Education),,,,
+2023-24,Ansonia School District,P.A.C.E. - PM (Positive And Creative Education - PM),,,,
+2023-24,Area Cooperative Educational Services,The Bridge at ACES,,,,0.0
+2023-24,Area Cooperative Educational Services,Whitney Academy,,,,
+2023-24,Area Cooperative Educational Services,Whitney High School North,,,,
+2023-24,Bethel School District,TASK,,,,
+2023-24,Branford School District,Branford High School Atlas Program,,,,8.0
+2023-24,Bridgeport School District,Bridgeport Learning Center,,,,
+2023-24,Bristol School District,ACCESS,,,,0.0
+2023-24,Bristol School District,Bristol Central High School EXCEL,,,,
+2023-24,Bristol School District,Bristol Central High School Learning Center,,,,
+2023-24,Bristol School District,Bristol Eastern High School EXCEL,,,,
+2023-24,Bristol School District,Bristol Eastern High School Learning Center,,,,
+2023-24,Bristol School District,Destinations Attendance Recovery,,,,0.0
+2023-24,Capitol Region Education Council,CREC Impact Academy,,,,8.0
+2023-24,Capitol Region Education Council,Farmington Valley Regional Diagnostic Center,,,,
+2023-24,Capitol Region Education Council,John J. Allison Polaris Center,,,,
+2023-24,Capitol Region Education Council,River Street School,,,,0.0
+2023-24,Cheshire School District,Humiston Alternative School,,,,
+2023-24,Cooperative Educational Services,Merit Academy,,,,6.0
+2023-24,Coventry School District,Coventry Academy,,,,
+2023-24,Derby School District,RAISE Academy,,,,
+2023-24,East Hampton School District,The Learning Center at East Hampton,,,,
+2023-24,East Hartford School District,Woodland School,,,,8.0
+2023-24,East Lyme School District,Coastal Connections,,,,0.0
+2023-24,Eastern Connecticut Regional Educational Service Center (EASTCONN),EastConn Special Education,,,,
+2023-24,EdAdvance,ACCESS Middle and High School,,,,
+2023-24,EdAdvance,Steps Middle and High School,,,,
+2023-24,EdAdvance,Steps-Expelled Student,,,,
+2023-24,Ellington School District,"BASES - Behavioral, Academic, Social and Emotional Support Program",,,,
+2023-24,Ellington School District,TEPSEP - The Ellington Public Schools Expulsion Program,,,,
+2023-24,Enfield School District,Eagle Academy - High,,,,0.0
+2023-24,Enfield School District,Enfield Alternative Education Program,,,,
+2023-24,Fairfield School District,Walter Fitzgerald Campus,,,,7.0
+2023-24,Farmington School District,Farmington Alternative High School,,,,0.0
+2023-24,Glastonbury School District,Links Academy,,,,7.0
+2023-24,Greenwich School District,Windrose,,,,9.0
+2023-24,Griswold School District,Griswold Soule Street Academy,,,,
+2023-24,Groton School District,Central Office Academy,,,,0.0
+2023-24,Groton School District,New Beginnings Alternative Program,,,,
+2023-24,Hamden School District,Hamden Collaborative Learning Center,,,,12.0
+2023-24,Hartford School District,Kinsella Magnet School of Performing Arts: High School Campus,,,,19.0
+2023-24,Hartford School District,New Visions,,,,
+2023-24,Hartford School District,RISE - Hartford Public High School,,,,
+2023-24,Highville Charter School District,Highville Charter School,,,,12.0
+2023-24,Jumoke Academy District,Jumoke Academy,,,,
+2023-24,Manchester School District,Manchester High School-Site 2,,,,9.0
+2023-24,Manchester School District,Manchester Regional Academy,,,,6.0
+2023-24,Manchester School District,New Horizons,,,,0.0
+2023-24,Meriden School District,STARS - HS,,,,0.0
+2023-24,Meriden School District,Success Academy,,,,
+2023-24,Meriden School District,TLC - MHS,,,,
+2023-24,Meriden School District,TLC - PHS,,,,0.0
+2023-24,Meriden School District,TSC - MHS,,,,0.0
+2023-24,Meriden School District,TSC - PHS,,,,
+2023-24,Meriden School District,Venture Academy,,,,
+2023-24,Middletown School District,Virtual Learning Academy - MHS,,,,0.0
+2023-24,Milford School District,The Academy,,,,10.0
+2023-24,Monroe School District,Masuk Alternative Program,,,,
+2023-24,Montville School District,The Palmer School,,,,
+2023-24,Naugatuck School District,Genesis Academy,,,,0.0
+2023-24,New Britain School District,Brookside School,,,,
+2023-24,New Britain School District,The Catalyst Academy,,,,
+2023-24,New Haven School District,Gateway to College Program,,,,6.0
+2023-24,New Haven School District,New Haven Collaborative,,,,0.0
+2023-24,New Haven School District,Riverside Education Academy,,,,8.0
+2023-24,New London School District,Start on Success (SOS),,,,0.0
+2023-24,Norwalk School District,Norwalk Alternative Opportunity Program,,,,0.0
+2023-24,Norwich Free Academy District,Compass,,,,
+2023-24,Norwich Free Academy District,Wildcat Learning Academy,,,,
+2023-24,Oxford School District,Connections Alternative Learning Center,,,,
+2023-24,Regional School District 07,AIM,,,,
+2023-24,Regional School District 07,Links,,,,
+2023-24,Regional School District 07,STEP,,,,
+2023-24,Regional School District 13,Coginchaug Academy,,,,0.0
+2023-24,Regional School District 15,MIJ Program,,,,0.0
+2023-24,Regional School District 19,E.O. Smith High School at the Depot Campus,,,,8.0
+2023-24,Ridgefield School District,Alternative High School,,,,
+2023-24,South Windsor School District,Alternative Education Program,,,,
+2023-24,Southington School District,Comprehensive Learning Center (CLC) - SHS,,,,
+2023-24,Southington School District,Karen Smith Academy,,,,11.0
+2023-24,Southington School District,Therapeutic Learning Center (TLC) - SHS,,,,
+2023-24,Stamford School District,Anchor,,,,10.0
+2023-24,Stamford School District,REACH - SHS,,,,0.0
+2023-24,Stamford School District,SPS Remote Learning Program (RLP),,,,
+2023-24,Stamford School District,"The Academy of Information, Technology, & Engineering ARBOR",,,,
+2023-24,Stonington School District,SAILS,,,,
+2023-24,Stonington School District,The Learning Annex,,,,
+2023-24,Stratford School District,ALPHA,,,,9.0
+2023-24,Thomaston School District,PATHS,,,,
+2023-24,Tolland School District,TALC,,,,
+2023-24,Trumbull School District,REACH,,,,
+2023-24,Trumbull School District,Trumbull Alternative School,,,,
+2023-24,Unified School District #2,Albert J. Solnit - South Campus,,,,
+2023-24,Unified School District #2,Albert J. Solnit Children's Center - North Campus,,,,
+2023-24,Waterbury School District,Enlightenment School,,,,
+2023-24,Waterbury School District,State Street School,,,,
+2023-24,West Hartford School District,REACH,,,,12.0
+2023-24,West Hartford School District,Strive-West Hartford,,,,6.0
+2023-24,West Haven School District,Blended,,,,13.0
+2023-24,West Haven School District,PACE,,,,7.0
+2023-24,Wilton School District,Genesis,,,,
+2023-24,Windham School District,CORE,,,,
+2023-24,Windsor Locks School District,Pine Meadow Academy,,,,10.0
+2023-24,Wolcott School District,Phoenix Program,,,,
+2024-25,Darien School District,Darien High School,615.0,603.0,1218.0,351.0
+2024-25,New Canaan School District,New Canaan High School,612.0,603.0,1215.0,295.0
+2024-25,Wilton School District,Wilton High School,606.0,603.0,1209.0,
+2024-25,Westport School District,Staples High School,609.0,596.0,1205.0,401.0
+2024-25,Weston School District,Weston High School,607.0,585.0,1192.0,163.0
+2024-25,Regional School District 18,Lyme-Old Lyme High School,601.0,582.0,1183.0,86.0
+2024-25,Avon School District,Avon High School,593.0,573.0,1166.0,212.0
+2024-25,Ridgefield School District,Ridgefield High School,589.0,573.0,1162.0,
+2024-25,Greenwich School District,Greenwich High School,586.0,575.0,1161.0,640.0
+2024-25,Madison School District,Daniel Hand High School,576.0,579.0,1155.0,182.0
+2024-25,West Hartford School District,Hall High School,589.0,562.0,1151.0,327.0
+2024-25,Farmington School District,Farmington High School,577.0,565.0,1142.0,322.0
+2024-25,Fairfield School District,Fairfield Ludlowe High School,583.0,558.0,1141.0,348.0
+2024-25,Glastonbury School District,Glastonbury High School,573.0,564.0,1137.0,
+2024-25,Regional School District 09,Joel Barlow High School,567.0,558.0,1125.0,160.0
+2024-25,Simsbury School District,Simsbury High School,570.0,547.0,1117.0,287.0
+2024-25,Regional School District 05,Amity Regional High School,564.0,548.0,1112.0,318.0
+2024-25,Guilford School District,Guilford High School,561.0,547.0,1108.0,213.0
+2024-25,Regional School District 12,Shepaug Valley School,562.0,538.0,1100.0,103.0
+2024-25,East Lyme School District,East Lyme High School,564.0,535.0,1099.0,233.0
+2024-25,Cheshire School District,Cheshire High School,555.0,541.0,1096.0,
+2024-25,Rocky Hill School District,Rocky Hill High School,549.0,547.0,1096.0,181.0
+2024-25,South Windsor School District,South Windsor High School,546.0,544.0,1090.0,
+2024-25,Coventry School District,Coventry High School,556.0,531.0,1087.0,
+2024-25,Canton School District,Canton High School,562.0,524.0,1086.0,99.0
+2024-25,New Fairfield School District,New Fairfield High School,551.0,534.0,1085.0,
+2024-25,Regional School District 17,Haddam-Killingworth High School,554.0,531.0,1085.0,125.0
+2024-25,East Granby School District,East Granby High School,555.0,529.0,1084.0,66.0
+2024-25,East Hartford School District,Connecticut IB Academy,548.0,536.0,1084.0,45.0
+2024-25,Granby School District,Granby Memorial High School,560.0,524.0,1084.0,131.0
+2024-25,Regional School District 08,RHAM High School,552.0,532.0,1084.0,175.0
+2024-25,Ellington School District,Ellington High School,543.0,538.0,1081.0,172.0
+2024-25,Trumbull School District,Trumbull High School,546.0,534.0,1080.0,547.0
+2024-25,Stonington School District,Stonington High School,554.0,525.0,1079.0,123.0
+2024-25,Waterford School District,Waterford High School,540.0,536.0,1076.0,181.0
+2024-25,Newtown School District,Newtown High School,548.0,527.0,1075.0,281.0
+2024-25,West Hartford School District,Conard High School,544.0,527.0,1071.0,344.0
+2024-25,Fairfield School District,Fairfield Warde High School,542.0,527.0,1069.0,342.0
+2024-25,Monroe School District,Masuk High School,545.0,524.0,1069.0,
+2024-25,North Stonington School District,Wheeler High School,552.0,516.0,1068.0,49.0
+2024-25,Regional School District 19,E. O. Smith High School,550.0,518.0,1068.0,
+2024-25,Learn,Marine Science Magnet High School,553.0,514.0,1067.0,64.0
+2024-25,Norwalk School District,Center for Global Studies,555.0,505.0,1060.0,65.0
+2024-25,Old Saybrook School District,Old Saybrook Senior High School,544.0,515.0,1059.0,72.0
+2024-25,Brookfield School District,Brookfield High School,538.0,516.0,1054.0,201.0
+2024-25,Regional School District 13,Coginchaug Regional High School,535.0,516.0,1051.0,
+2024-25,Suffield School District,Suffield High School,542.0,509.0,1051.0,138.0
+2024-25,Tolland School District,Tolland High School,528.0,521.0,1049.0,166.0
+2024-25,Stafford School District,Stafford High School,541.0,506.0,1047.0,89.0
+2024-25,Regional School District 10,Lewis S. Mills High School,533.0,512.0,1045.0,159.0
+2024-25,Regional School District 15,Pomperaug Regional High School,527.0,517.0,1044.0,
+2024-25,Milford School District,Joseph A. Foran High School,530.0,513.0,1043.0,182.0
+2024-25,Ledyard School District,Ledyard High School,544.0,498.0,1042.0,173.0
+2024-25,Regional School District 07,Northwestern Regional High School,527.0,510.0,1037.0,114.0
+2024-25,New Haven School District,Engineering - Science University Magnet School,539.0,497.0,1036.0,81.0
+2024-25,East Hampton School District,East Hampton High School,544.0,490.0,1034.0,117.0
+2024-25,Bolton School District,Bolton High School,527.0,506.0,1033.0,64.0
+2024-25,Regional School District 16,Woodland Regional High School,520.0,512.0,1032.0,149.0
+2024-25,Bethel School District,Bethel High School,526.0,503.0,1029.0,266.0
+2024-25,North Branford School District,North Branford High School,527.0,499.0,1026.0,101.0
+2024-25,Regional School District 20,Lakeview High School,530.0,496.0,1026.0,146.0
+2024-25,Cromwell School District,Cromwell High School,524.0,500.0,1024.0,111.0
+2024-25,Colchester School District,Bacon Academy,522.0,501.0,1023.0,142.0
+2024-25,Regional School District 04,Valley Regional High School,524.0,496.0,1020.0,104.0
+2024-25,Regional School District 14,Nonnewaug High School,515.0,504.0,1019.0,185.0
+2024-25,Shelton School District,Shelton High School,518.0,501.0,1019.0,
+2024-25,Berlin School District,Berlin High School,520.0,498.0,1018.0,184.0
+2024-25,North Haven School District,North Haven High School,520.0,498.0,1018.0,211.0
+2024-25,Somers School District,Somers High School,524.0,493.0,1017.0,69.0
+2024-25,Stamford School District,"The Academy of Information, Technology & Engineering",526.0,491.0,1017.0,165.0
+2024-25,Thomaston School District,Thomaston High School,539.0,478.0,1017.0,
+2024-25,Branford School District,Branford High School,517.0,497.0,1014.0,
+2024-25,Milford School District,Jonathan Law High School,516.0,492.0,1008.0,181.0
+2024-25,Learn,Three Rivers Middle College Magnet School,525.0,481.0,1006.0,41.0
+2024-25,The Woodstock Academy District,The Woodstock Academy,517.0,488.0,1005.0,271.0
+2024-25,Southington School District,Southington High School,513.0,491.0,1004.0,475.0
+2024-25,Portland School District,Portland High School,520.0,483.0,1003.0,80.0
+2024-25,Clinton School District,The Morgan School,510.0,485.0,995.0,129.0
+2024-25,Oxford School District,Oxford High School,503.0,492.0,995.0,116.0
+2024-25,Regional School District 01,Housatonic Valley Regional High School,505.0,490.0,995.0,84.0
+2024-25,Wallingford School District,Lyman Hall High School,512.0,482.0,994.0,224.0
+2024-25,Westbrook School District,Westbrook High School,497.0,497.0,994.0,43.0
+2024-25,Newington School District,Newington High School,508.0,484.0,992.0,292.0
+2024-25,Hartford School District,University High School of Science and Engineering,499.0,492.0,991.0,107.0
+2024-25,Wallingford School District,Mark T. Sheehan High School,511.0,477.0,988.0,
+2024-25,Wethersfield School District,Wethersfield High School,508.0,480.0,988.0,291.0
+2024-25,Wolcott School District,Wolcott High School,504.0,482.0,986.0,
+2024-25,Groton School District,Robert E. Fitch High School,501.0,481.0,982.0,
+2024-25,East Haddam School District,Nathan Hale-Ray High School,511.0,469.0,980.0,58.0
+2024-25,Norwalk School District,P-TECH Norwalk,507.0,472.0,979.0,88.0
+2024-25,Bridgeport School District,"Aerospace/Hydrospace, Engineering and Physical Sciences Magnet High School",498.0,477.0,975.0,79.0
+2024-25,Lebanon School District,Lyman Memorial High School,496.0,471.0,967.0,
+2024-25,Plymouth School District,Terryville High School,501.0,464.0,965.0,82.0
+2024-25,Enfield School District,Enfield High School,491.0,473.0,964.0,306.0
+2024-25,New Milford School District,New Milford High School,497.0,466.0,963.0,268.0
+2024-25,Seymour School District,Seymour High School,495.0,468.0,963.0,148.0
+2024-25,Montville School District,Montville High School,499.0,460.0,959.0,
+2024-25,Watertown School District,Watertown High School,493.0,465.0,958.0,
+2024-25,Plainville School District,Plainville High School,489.0,465.0,954.0,169.0
+2024-25,Killingly School District,Killingly High School,502.0,444.0,946.0,187.0
+2024-25,Norwalk School District,Brien McMahon High School,483.0,463.0,946.0,379.0
+2024-25,Bristol School District,Bristol Eastern High School,480.0,456.0,936.0,218.0
+2024-25,Bridgeport School District,Information Technology & Software Engineering Magnet High School,488.0,447.0,935.0,83.0
+2024-25,Eastern Connecticut Regional Educational Service Center (EASTCONN),Arts at the Capitol Theater Magnet School (ACT),505.0,430.0,935.0,
+2024-25,Eastern Connecticut Regional Educational Service Center (EASTCONN),Quinebaug Middle College,503.0,431.0,934.0,45.0
+2024-25,Bristol School District,Bristol Central High School,477.0,456.0,933.0,278.0
+2024-25,Thompson School District,Tourtellotte Memorial High School,494.0,439.0,933.0,47.0
+2024-25,Norwalk School District,Norwalk High School,472.0,460.0,932.0,299.0
+2024-25,East Windsor School District,East Windsor High School,474.0,456.0,930.0,58.0
+2024-25,Hamden School District,Hamden High School,476.0,452.0,928.0,368.0
+2024-25,Achievement First Bridgeport Academy District,Achievement First Bridgeport Academy,474.0,453.0,927.0,48.0
+2024-25,The Gilbert School District,The Gilbert School,488.0,439.0,927.0,58.0
+2024-25,Stamford School District,Stamford High School,472.0,454.0,926.0,459.0
+2024-25,Vernon School District,Rockville High School,474.0,449.0,923.0,231.0
+2024-25,Windsor Locks School District,Windsor Locks High School,477.0,446.0,923.0,
+2024-25,Windsor School District,Windsor High School,470.0,451.0,921.0,255.0
+2024-25,Stratford School District,Stratford High School,479.0,440.0,919.0,279.0
+2024-25,Norwich Free Academy District,Norwich Free Academy,476.0,442.0,918.0,470.0
+2024-25,Connecticut Technical Education and Career System,Henry Abbott Technical High School,474.0,443.0,917.0,164.0
+2024-25,Griswold School District,Griswold High School,475.0,441.0,916.0,
+2024-25,Waterbury School District,Waterbury Career Academy,478.0,438.0,916.0,158.0
+2024-25,Meriden School District,Francis T. Maloney High School,473.0,436.0,909.0,317.0
+2024-25,Amistad Academy District,Amistad Academy,465.0,441.0,906.0,47.0
+2024-25,Goodwin University Educational Services (GUES),Connecticut River Academy at Goodwin University,469.0,433.0,902.0,107.0
+2024-25,New Haven School District,New Haven Academy,463.0,439.0,902.0,63.0
+2024-25,Bridgeport School District,"Biotechnology, Research & Zoological Studies Magnet High School",474.0,426.0,900.0,76.0
+2024-25,East Haven School District,East Haven High School,466.0,434.0,900.0,209.0
+2024-25,Middletown School District,Middletown High School,468.0,432.0,900.0,277.0
+2024-25,Hartford School District,Hartford Magnet Trinity College Academy,463.0,436.0,899.0,115.0
+2024-25,Stratford School District,Bunnell High School,467.0,431.0,898.0,271.0
+2024-25,Waterbury School District,Waterbury Arts Magnet School,468.0,430.0,898.0,112.0
+2024-25,Manchester School District,Manchester High School,460.0,437.0,897.0,346.0
+2024-25,Common Ground High School District,Common Ground High School,460.0,436.0,896.0,45.0
+2024-25,Torrington School District,Torrington High School,460.0,436.0,896.0,253.0
+2024-25,Putnam School District,Putnam High School,467.0,427.0,894.0,58.0
+2024-25,The Bridge Academy District,The Bridge Academy,453.0,438.0,891.0,45.0
+2024-25,Hartford School District,Classical Magnet School,463.0,427.0,890.0,71.0
+2024-25,New Haven School District,Cooperative High School - Inter-District Magnet,464.0,426.0,890.0,116.0
+2024-25,New Haven School District,Sound School,463.0,426.0,889.0,83.0
+2024-25,Stamford School District,Westhill High School,457.0,432.0,889.0,424.0
+2024-25,Capitol Region Education Council,Academy of Aerospace and Engineering,462.0,426.0,888.0,101.0
+2024-25,East Hartford School District,East Hartford High School,451.0,437.0,888.0,431.0
+2024-25,Elm City College Preparatory School District,Elm City College Preparatory School,467.0,421.0,888.0,32.0
+2024-25,Capital Preparatory Harbor School District,Capital Preparatory Harbor School,462.0,421.0,883.0,54.0
+2024-25,Connecticut Technical Education and Career System,W. F. Kaynor Technical High School,453.0,428.0,881.0,188.0
+2024-25,Plainfield School District,Plainfield High School,459.0,419.0,878.0,145.0
+2024-25,Capitol Region Education Council,Academy of Science and Innovation,466.0,411.0,877.0,107.0
+2024-25,Hartford School District,Great Path Academy at CT State Manchester,466.0,410.0,876.0,58.0
+2024-25,Connecticut Technical Education and Career System,H. H. Ellis Technical High School,449.0,425.0,874.0,146.0
+2024-25,Hartford School District,Sport and Medical Sciences Academy,440.0,431.0,871.0,54.0
+2024-25,Connecticut Technical Education and Career System,Ella T. Grasso Technical High School,446.0,422.0,868.0,165.0
+2024-25,West Haven School District,West Haven High School,445.0,423.0,868.0,451.0
+2024-25,Bloomfield School District,Bloomfield High School,451.0,414.0,865.0,124.0
+2024-25,Connecticut Technical Education and Career System,H. C. Wilcox Technical High School,447.0,416.0,863.0,170.0
+2024-25,Connecticut Technical Education and Career System,Norwich Technical High School,435.0,428.0,863.0,149.0
+2024-25,Ansonia School District,Ansonia High School,445.0,417.0,862.0,141.0
+2024-25,Connecticut Technical Education and Career System,Emmett O'Brien Technical High School,449.0,413.0,862.0,124.0
+2024-25,Derby School District,Derby High School,445.0,414.0,859.0,
+2024-25,Capitol Region Education Council,Academy of International Studies 6-12,459.0,398.0,857.0,80.0
+2024-25,Connecticut Technical Education and Career System,Windham Technical High School,441.0,413.0,854.0,112.0
+2024-25,Danbury School District,Danbury High School,440.0,414.0,854.0,809.0
+2024-25,Hartford School District,Kinsella Magnet School of Performing Arts: High School Campus,457.0,396.0,853.0,34.0
+2024-25,Naugatuck School District,Naugatuck High School,441.0,412.0,853.0,289.0
+2024-25,Achievement First Hartford Academy District,Achievement First Hartford Academy,431.0,421.0,852.0,48.0
+2024-25,New Haven School District,Metropolitan Business Academy,448.0,402.0,850.0,77.0
+2024-25,Hartford School District,Capital Preparatory Magnet School,440.0,408.0,848.0,32.0
+2024-25,Bridgeport School District,Bridgeport Military Academy,442.0,403.0,845.0,62.0
+2024-25,Bridgeport School District,Central High School,440.0,403.0,843.0,371.0
+2024-25,Explorations District,Explorations,454.0,388.0,842.0,21.0
+2024-25,New Haven School District,Hill Regional Career High School,433.0,409.0,842.0,136.0
+2024-25,New London School District,Science and Technology Magnet Pathway for High School Grades,430.0,412.0,842.0,34.0
+2024-25,Connecticut Technical Education and Career System,Oliver Wolcott Technical High School,428.0,413.0,841.0,149.0
+2024-25,Hartford School District,Pathways Academy of Technology and Design,424.0,414.0,838.0,67.0
+2024-25,Connecticut Technical Education and Career System,Platt Technical High School,435.0,401.0,836.0,171.0
+2024-25,Capitol Region Education Council,Greater Hartford Academy of the Arts High School - Full Day,448.0,387.0,835.0,91.0
+2024-25,Meriden School District,Orville H. Platt High School,431.0,404.0,835.0,267.0
+2024-25,Connecticut Technical Education and Career System,Bullard-Havens Technical High School,428.0,406.0,834.0,196.0
+2024-25,Connecticut Technical Education and Career System,J. M. Wright Technical High School,434.0,398.0,832.0,102.0
+2024-25,Connecticut Technical Education and Career System,Eli Whitney Technical High School,430.0,401.0,831.0,126.0
+2024-25,Connecticut Technical Education and Career System,E. C. Goodwin Technical High School,424.0,405.0,829.0,150.0
+2024-25,Connecticut Technical Education and Career System,Howell Cheney Technical High School,428.0,399.0,827.0,142.0
+2024-25,New Britain School District,New Britain High School,427.0,396.0,823.0,476.0
+2024-25,Windham School District,Windham High School,418.0,401.0,819.0,
+2024-25,Connecticut Technical Education and Career System,A. I. Prince Technical High School,418.0,400.0,818.0,169.0
+2024-25,New Haven School District,High School In The Community,426.0,388.0,814.0,48.0
+2024-25,Capitol Region Education Council,Academy of Computer Science and Engineering,428.0,381.0,809.0,139.0
+2024-25,Waterbury School District,John F. Kennedy High School,410.0,388.0,798.0,300.0
+2024-25,New Haven School District,Wilbur Cross High School,410.0,385.0,795.0,325.0
+2024-25,Connecticut Technical Education and Career System,Vinal Technical High School,407.0,386.0,793.0,117.0
+2024-25,Great Oaks Charter School District,Great Oaks Charter School,412.0,376.0,788.0,76.0
+2024-25,Waterbury School District,Crosby High School,411.0,377.0,788.0,318.0
+2024-25,New Haven School District,James Hillhouse High School,398.0,380.0,778.0,216.0
+2024-25,Bridgeport School District,Warren Harding High School,407.0,359.0,766.0,224.0
+2024-25,Waterbury School District,Wilby High School,385.0,363.0,748.0,265.0
+2024-25,Danbury School District,Alternative Center For Excellence,393.0,353.0,746.0,22.0
+2024-25,Hartford School District,Weaver High School,359.0,371.0,730.0,118.0
+2024-25,Hartford School District,Hartford Public High School,354.0,367.0,721.0,91.0
+2024-25,Bridgeport School District,Bassick High School,370.0,348.0,718.0,201.0
+2024-25,Hartford School District,Bulkeley High School,368.0,348.0,716.0,93.0
+2024-25,New London School District,New London High School,372.0,342.0,714.0,132.0
+2024-25,Area Cooperative Educational Services,Whitney High School North,379.0,331.0,710.0,22.0
+2024-25,New Britain School District,New Britain High School Satellite Careers Academy,353.0,317.0,670.0,68.0
+2024-25,East Hartford School District,Synergy Alternative Program,325.0,300.0,625.0,30.0
+2024-25,Ansonia School District,P.A.C.E. (Positive And Creative Education),,,,
+2024-25,Ansonia School District,P.A.C.E. - PM (Positive And Creative Education - PM),,,,
+2024-25,Area Cooperative Educational Services,Center for Autism Spectrum and Development Disorders,,,,0.0
+2024-25,Area Cooperative Educational Services,The Bridge at ACES,,,,
+2024-25,Area Cooperative Educational Services,Whitney Academy,,,,
+2024-25,Bethel School District,TASK,,,,0.0
+2024-25,Bloomfield School District,Global Experience Magnet School,,,,19.0
+2024-25,Branford School District,Branford High School Atlas Program,,,,
+2024-25,Bridgeport School District,Bridgeport Learning Center,,,,0.0
+2024-25,Bristol School District,ACCESS,,,,0.0
+2024-25,Bristol School District,Bristol Central High School EXCEL,,,,
+2024-25,Bristol School District,Bristol Central High School Learning Center,,,,
+2024-25,Bristol School District,Bristol Eastern High School EXCEL,,,,0.0
+2024-25,Bristol School District,Bristol Eastern High School Learning Center,,,,
+2024-25,Bristol School District,Bristol Preparatory Academy,,,,13.0
+2024-25,Bristol School District,Destinations Attendance Recovery,,,,
+2024-25,Capitol Region Education Council,CREC Impact Academy,,,,15.0
+2024-25,Capitol Region Education Council,Farmington Valley Regional Diagnostic Center,,,,
+2024-25,Capitol Region Education Council,John J. Allison Polaris Center,,,,
+2024-25,Cheshire School District,Humiston Alternative School,,,,
+2024-25,Cooperative Educational Services,Merit Academy,,,,6.0
+2024-25,Coventry School District,Coventry Academy,,,,
+2024-25,Derby School District,Alternative Education Program,,,,
+2024-25,Derby School District,RAISE Academy,,,,0.0
+2024-25,East Hampton School District,The Learning Center at East Hampton,,,,0.0
+2024-25,East Hartford School District,Woodland School,,,,6.0
+2024-25,Eastern Connecticut Regional Educational Service Center (EASTCONN),EastConn Special Education,,,,
+2024-25,EdAdvance,ACCESS Middle and High School,,,,
+2024-25,EdAdvance,Steps Middle and High School,,,,
+2024-25,EdAdvance,Steps-Expelled Student,,,,
+2024-25,Ellington School District,"BASES - Behavioral, Academic, Social and Emotional Support Program",,,,
+2024-25,Ellington School District,TEPSEP - The Ellington Public Schools Expulsion Program,,,,
+2024-25,Enfield School District,Eagle Academy - High,,,,
+2024-25,Enfield School District,Enfield Alternative Education Program,,,,
+2024-25,Fairfield School District,Walter Fitzgerald Campus,,,,12.0
+2024-25,Farmington School District,Farmington Alternative High School,,,,0.0
+2024-25,Glastonbury School District,Links Academy,,,,
+2024-25,Greenwich School District,Windrose,,,,8.0
+2024-25,Griswold School District,Griswold Soule Street Academy,,,,
+2024-25,Groton School District,Central Office Academy,,,,0.0
+2024-25,Groton School District,New Beginnings Alternative Program,,,,
+2024-25,Hamden School District,Hamden Collaborative Learning Center,,,,9.0
+2024-25,Hartford School District,New Visions,,,,8.0
+2024-25,Hartford School District,RISE - Hartford Public High School,,,,
+2024-25,Hartford School District,iGOAL 1 - HPHS,,,,
+2024-25,Highville Charter School District,Highville Charter School,,,,11.0
+2024-25,Jumoke Academy District,Jumoke Academy,,,,
+2024-25,Learn,LEARN SAILS Program,,,,
+2024-25,Learn,Learn Intensive Program,,,,
+2024-25,Lebanon School District,Pass Academy,,,,
+2024-25,Manchester School District,Manchester High School-Site 2,,,,11.0
+2024-25,Manchester School District,Manchester Regional Academy,,,,8.0
+2024-25,Manchester School District,New Horizons,,,,0.0
+2024-25,Meriden School District,STARS - HS,,,,0.0
+2024-25,Meriden School District,Success Academy,,,,6.0
+2024-25,Meriden School District,TLC - MHS,,,,
+2024-25,Meriden School District,TLC - PHS,,,,0.0
+2024-25,Meriden School District,TSC - MHS,,,,
+2024-25,Meriden School District,TSC - PHS,,,,
+2024-25,Meriden School District,Venture Academy,,,,0.0
+2024-25,Middletown School District,Evening Program - MHS,,,,0.0
+2024-25,Middletown School District,MHS - Alternative Education Program 2,,,,0.0
+2024-25,Middletown School District,Virtual Learning Academy - MHS,,,,0.0
+2024-25,Milford School District,The Academy,,,,7.0
+2024-25,Monroe School District,Masuk Alternative Program,,,,
+2024-25,Montville School District,The Palmer School,,,,
+2024-25,New Britain School District,Brookside School,,,,
+2024-25,New Britain School District,Brown-Springer Academic Center,,,,
+2024-25,New Britain School District,The Catalyst Academy,,,,
+2024-25,New Fairfield School District,Alternative Learning Center,,,,
+2024-25,New Haven School District,Gateway to College Program,,,,
+2024-25,New Haven School District,New Haven Collaborative,,,,0.0
+2024-25,New Haven School District,Riverside Education Academy,,,,
+2024-25,New London School District,New London Visual and Performing Arts Magnet Pathway,,,,16.0
+2024-25,Norwalk School District,Norwalk Alternative Opportunity Program,,,,0.0
+2024-25,Norwich Free Academy District,Atlas,,,,0.0
+2024-25,Norwich Free Academy District,Compass,,,,
+2024-25,Norwich Free Academy District,Wildcat Learning Academy,,,,
+2024-25,Norwich School District,Virtual Learning Academy,,,,0.0
+2024-25,Regional School District 07,AIM,,,,
+2024-25,Regional School District 07,STEP,,,,
+2024-25,Regional School District 11,Parish Hill High School,,,,18.0
+2024-25,Regional School District 13,Coginchaug Academy,,,,
+2024-25,Regional School District 15,MIJ Program,,,,
+2024-25,Regional School District 18,Alternative Program,,,,0.0
+2024-25,Regional School District 19,E.O. Smith High School at the Depot Campus,,,,
+2024-25,Ridgefield School District,Alternative High School,,,,
+2024-25,Shelton School District,Shelton Pathways Academy,,,,
+2024-25,South Windsor School District,Alternative Education Program,,,,
+2024-25,Southington School District,Karen Smith Academy,,,,
+2024-25,Southington School District,Therapeutic Learning Center (TLC) - SHS,,,,
+2024-25,Stamford School District,Anchor,,,,7.0
+2024-25,Stamford School District,SPS Remote Learning Program (RLP),,,,
+2024-25,Stamford School District,STEPS Stamford,,,,6.0
+2024-25,Stamford School District,"The Academy of Information, Technology, & Engineering ARBOR",,,,
+2024-25,Stonington School District,SAILS,,,,
+2024-25,Stonington School District,The Learning Annex,,,,
+2024-25,The Woodstock Academy District,The Woodstock Academy STRIVE Transition/Vocational Program,,,,0.0
+2024-25,The Woodstock Academy District,The Woodstock Academy Therapeutic Academy,,,,0.0
+2024-25,Thomaston School District,PATHS,,,,
+2024-25,Trumbull School District,REACH,,,,
+2024-25,Trumbull School District,Trumbull Alternative School,,,,
+2024-25,Unified School District #2,Albert J. Solnit - South Campus,,,,
+2024-25,Unified School District #2,Albert J. Solnit Children's Center - North Campus,,,,
+2024-25,Vernon School District,Park Street Learning Center (PSLC),,,,0.0
+2024-25,Wallingford School District,BenHaven ABC High School Program,,,,
+2024-25,Waterbury School District,Enlightenment School,,,,8.0
+2024-25,Waterbury School District,Expulsion Academy,,,,
+2024-25,Waterbury School District,State Street School,,,,
+2024-25,Watertown School District,Watertown Alternative Academy,,,,
+2024-25,West Hartford School District,REACH,,,,
+2024-25,West Hartford School District,Strive-West Hartford,,,,
+2024-25,West Haven School District,Blended,,,,11.0
+2024-25,West Haven School District,PACE,,,,8.0
+2024-25,Wilton School District,Genesis,,,,
+2024-25,Windham School District,CORE,,,,
+2024-25,Windsor Locks School District,Pine Meadow Academy,,,,
+2024-25,Wolcott School District,Phoenix Program,,,,
